@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:42:58.483514+00:00",
+ "updated": "2027-01-02T13:19:21.690294+00:00",
  "sources": [
   {
    "institution": "Astana Financial Services Authority",
@@ -90,42 +90,42 @@
   {
    "institution": "Asian Development Bank",
    "jurisdiction": "Asia",
-   "source": "https://www.adb.org/news/releases",
+   "source": "https://www.adb.org/news",
    "items": [
     {
-     "title": "ADB Appoints Safdar Parvez as Director General for Southeast Asia",
-     "url": "https://www.adb.org/news/adb-appoints-safdar-parvez-director-general-southeast-asia",
+     "title": "Looking Beyond Workshops: A Sustainable Model for Professional Learning in Externally Aided Projects",
+     "url": "https://www.adb.org/node/1202001",
      "lang": "en",
-     "en": "ADB Appoints Safdar Parvez as Director General for Southeast Asia",
-     "es": "ADB Appoints Safdar Parvez as Director General for Southeast Asia"
+     "en": "Looking Beyond Workshops: A Sustainable Model for Professional Learning in Externally Aided Projects",
+     "es": "Looking Beyond Workshops: A Sustainable Model for Professional Learning in Externally Aided Projects"
     },
     {
-     "title": "ADB Appoints Yong Ye as Director General for Central and West Asia",
-     "url": "https://www.adb.org/news/adb-appoints-yong-ye-director-general-central-and-west-asia",
+     "title": "Stress-Testing Infrastructure Plans with Futures Thinking",
+     "url": "https://www.adb.org/node/1201976",
      "lang": "en",
-     "en": "ADB Appoints Yong Ye as Director General for Central and West Asia",
-     "es": "ADB Appoints Yong Ye as Director General for Central and West Asia"
+     "en": "Stress-Testing Infrastructure Plans with Futures Thinking",
+     "es": "Stress-Testing Infrastructure Plans with Futures Thinking"
     },
     {
-     "title": "ADB Appoints Joyce Y. Meyer as Vice-President for East and Southeast Asia, the Pacific, and Business Intelligence and Operations",
-     "url": "https://www.adb.org/news/adb-appoints-joyce-y-meyer-vice-president-east-and-southeast-asia-pacific-and-business-intelligence-operations",
+     "title": "Beyond Family Care: How Care Services for Children and Seniors Can be a Viable Option",
+     "url": "https://www.adb.org/node/1201871",
      "lang": "en",
-     "en": "ADB Appoints Joyce Y. Meyer as Vice-President for East and Southeast Asia, the Pacific, and Business Intelligence and Operations",
-     "es": "ADB Appoints Joyce Y. Meyer as Vice-President for East and Southeast Asia, the Pacific, and Business Intelligence and Operations"
+     "en": "Beyond Family Care: How Care Services for Children and Seniors Can be a Viable Option",
+     "es": "Beyond Family Care: How Care Services for Children and Seniors Can be a Viable Option"
     },
     {
-     "title": "Growth in Developing Asia and the Pacific Holds Steady Even as Headwinds Persist",
-     "url": "https://www.adb.org/news/growth-developing-asia-and-pacific-holds-steady-even-headwinds-persist",
+     "title": "How Health Systems Can Drive Action on Extreme Heat",
+     "url": "https://www.adb.org/node/1201696",
      "lang": "en",
-     "en": "Growth in Developing Asia and the Pacific Holds Steady Even as Headwinds Persist",
-     "es": "Growth in Developing Asia and the Pacific Holds Steady Even as Headwinds Persist"
+     "en": "How Health Systems Can Drive Action on Extreme Heat",
+     "es": "How Health Systems Can Drive Action on Extreme Heat"
     },
     {
-     "title": "ADB Launches New Country Partnership Strategy for the People’s Republic of China",
-     "url": "https://www.adb.org/news/adb-launches-new-country-partnership-strategy-people-republic-china",
+     "title": "How ADB and Its Partners Work to Provide High Quality Development Solutions",
+     "url": "https://www.adb.org/solving-complex-challenges-together",
      "lang": "en",
-     "en": "ADB Launches New Country Partnership Strategy for the People’s Republic of China",
-     "es": "ADB Launches New Country Partnership Strategy for the People’s Republic of China"
+     "en": "How ADB and Its Partners Work to Provide High Quality Development Solutions",
+     "es": "How ADB and Its Partners Work to Provide High Quality Development Solutions"
     }
    ],
    "error": ""
@@ -222,13 +222,6 @@
    "source": "https://www.nbfira.org.bw/media-center",
    "items": [
     {
-     "title": "Public Notice – Minet Botswana (Pty) Ltd",
-     "url": "https://www.nbfira.org.bw/news/public-notice-minet-botswana-pty-ltd-2/",
-     "lang": "en",
-     "en": "Public Notice – Minet Botswana (Pty) Ltd",
-     "es": "Public Notice – Minet Botswana (Pty) Ltd"
-    },
-    {
      "title": "Supervisory Levies and Licensing Fees Proposal 2027/2028",
      "url": "https://www.nbfira.org.bw/news/supervisory-levies-and-licensing-fees-proposal-2027-2028/",
      "lang": "en",
@@ -255,6 +248,13 @@
      "lang": "en",
      "en": "NBFIRA Facilitate at The 4th Annual National Athletes’ Forum Hosted by Botswana National Olympic Committee (BNOC)",
      "es": "NBFIRA Facilitate at The 4th Annual National Athletes’ Forum Hosted by Botswana National Olympic Committee (BNOC)"
+    },
+    {
+     "title": "Vacancy: Analyst – Licensing",
+     "url": "https://www.nbfira.org.bw/news/vacancy-analyst-licensing/",
+     "lang": "en",
+     "en": "Vacancy: Analyst – Licensing",
+     "es": "Vacancy: Analyst – Licensing"
     }
    ],
    "error": ""
@@ -262,45 +262,9 @@
   {
    "institution": "Securities and Exchange Regulator of Cambodia",
    "jurisdiction": "Cambodia",
-   "source": "https://www.serc.gov.kh/english/",
-   "items": [
-    {
-     "title": "PRESS RELEASE Official Launch of the ACLEDA Trade application of ACLEDA Securities Pic",
-     "url": "https://www.serc.gov.kh/english/m77.php?pn=8&no=2610",
-     "lang": "en",
-     "en": "PRESS RELEASE Official Launch of the ACLEDA Trade application of ACLEDA Securities Pic",
-     "es": "PRESS RELEASE Official Launch of the ACLEDA Trade application of ACLEDA Securities Pic"
-    },
-    {
-     "title": "H.E. SOU Socheat Leads an Online Meeting with the U.S. Department of the Treasury on Real-World Asset Tokenization Technical Assistance and the Draft Law on Virtual Asset Management",
-     "url": "https://www.serc.gov.kh/english/m77.php?pn=8&no=2615",
-     "lang": "en",
-     "en": "H.E. SOU Socheat Leads an Online Meeting with the U.S. Department of the Treasury on Real-World Asset Tokenization Technical Assistance and the Draft Law on Virtual Asset Management",
-     "es": "H.E. SOU Socheat Leads an Online Meeting with the U.S. Department of the Treasury on Real-World Asset Tokenization Technical Assistance and the Draft Law on Virtual Asset Management"
-    },
-    {
-     "title": "H.E. SEANG Thirith Leads a Working Group Meeting to Review and Test the Investor ID Issuance and Trading Account Opening Process",
-     "url": "https://www.serc.gov.kh/english/m77.php?pn=8&no=2613",
-     "lang": "en",
-     "en": "H.E. SEANG Thirith Leads a Working Group Meeting to Review and Test the Investor ID Issuance and Trading Account Opening Process",
-     "es": "H.E. SEANG Thirith Leads a Working Group Meeting to Review and Test the Investor ID Issuance and Trading Account Opening Process"
-    },
-    {
-     "title": "H.E. Dr. VIN Pheakdey Leads an Online Meeting with a Regulatory Consultant to Discuss a Portfolio-Level Risk Map for Developing Risk-Based Supervision of Securities Intermediaries",
-     "url": "https://www.serc.gov.kh/english/m77.php?pn=8&no=2612",
-     "lang": "en",
-     "en": "H.E. Dr. VIN Pheakdey Leads an Online Meeting with a Regulatory Consultant to Discuss a Portfolio-Level Risk Map for Developing Risk-Based Supervision of Securities Intermediaries",
-     "es": "H.E. Dr. VIN Pheakdey Leads an Online Meeting with a Regulatory Consultant to Discuss a Portfolio-Level Risk Map for Developing Risk-Based Supervision of Securities Intermediaries"
-    },
-    {
-     "title": "H.E. SOU Socheat Leads a Delegation to Attend the ASEAN Working Committee on Capital Market Development (WC-CMD) Co-Chairs’ Handover Meeting",
-     "url": "https://www.serc.gov.kh/english/m77.php?pn=8&no=2611",
-     "lang": "en",
-     "en": "H.E. SOU Socheat Leads a Delegation to Attend the ASEAN Working Committee on Capital Market Development (WC-CMD) Co-Chairs’ Handover Meeting",
-     "es": "H.E. SOU Socheat Leads a Delegation to Attend the ASEAN Working Committee on Capital Market Development (WC-CMD) Co-Chairs’ Handover Meeting"
-    }
-   ],
-   "error": ""
+   "source": "https://www.serc.gov.kh",
+   "items": [],
+   "error": "HTTPError 403 Client Error: Forbidden for url: https://www.serc.gov.kh/english/m74.php?pn="
   },
   {
    "institution": "Centrale Bank van Curaçao en Sint Maarten",
@@ -509,39 +473,39 @@
    "source": "https://www.ifsca.gov.in/home/NewSection",
    "items": [
     {
-     "title": "Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
-     "url": "https://ifsca.gov.in/Legal/Index?MId=PkWjQoz2AQI=",
+     "title": "Direct listing of specified securities without public offer",
+     "url": "https://ifsca.gov.in/Legal/Index?MId=rxC9KfVFHeg=",
      "lang": "en",
-     "en": "Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
-     "es": "Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC"
+     "en": "Direct listing of specified securities without public offer",
+     "es": "Direct listing of specified securities without public offer"
     },
     {
-     "title": "IFSCA seeks public comments on the list of 'GPU and Connected Data Centre Equipment' proposed under the Framework for Leasing Activity in IFSC",
-     "url": "https://ifsca.gov.in/PressRelease/Index?MId=Fbyo6TCkDrk=",
+     "title": "Direct Listing without public Offer",
+     "url": "https://ifsca.gov.in/PressRelease/Index?MId=CsRuZcjoh3g=",
      "lang": "en",
-     "en": "IFSCA seeks public comments on the list of 'GPU and Connected Data Centre Equipment' proposed under the Framework for Leasing Activity in IFSC",
-     "es": "IFSCA seeks public comments on the list of 'GPU and Connected Data Centre Equipment' proposed under the Framework for Leasing Activity in IFSC"
+     "en": "Direct Listing without public Offer",
+     "es": "Direct Listing without public Offer"
     },
     {
-     "title": "Consultation Paper on the List of ‘GPU and Connected Data Centre Equipment’ Proposed for Inclusion in the Framework for Leasing Activity in IFSC",
-     "url": "https://ifsca.gov.in/ReportPublication/Index?MId=DdlTOxOgK2o=",
+     "title": "Go-Live of CKYCRR 2.0 on 08.01.2027 and Parallel operation of CKYCRR1.0 and Registration of New REs",
+     "url": "https://ifsca.gov.in/PressRelease/Index?MId=cpq Sjl4upE=",
      "lang": "en",
-     "en": "Consultation Paper on the List of ‘GPU and Connected Data Centre Equipment’ Proposed for Inclusion in the Framework for Leasing Activity in IFSC",
-     "es": "Consultation Paper on the List of ‘GPU and Connected Data Centre Equipment’ Proposed for Inclusion in the Framework for Leasing Activity in IFSC"
+     "en": "Go-Live of CKYCRR 2.0 on 08.01.2027 and Parallel operation of CKYCRR1.0 and Registration of New REs",
+     "es": "Go-Live of CKYCRR 2.0 on 08.01.2027 and Parallel operation of CKYCRR1.0 and Registration of New REs"
     },
     {
-     "title": "Advertisement for the position of Senior Consultant, Consultant Grade-I, and Young professional in IFSCA",
-     "url": "https://ifsca.gov.in/Career/Index?MId=2-DsiKaFzcA=",
+     "title": "IFSCA cautions regulated entities on heightened cyber threat environment",
+     "url": "https://ifsca.gov.in/PressRelease/Index?MId=NAjF4 boZe8=",
      "lang": "en",
-     "en": "Advertisement for the position of Senior Consultant, Consultant Grade-I, and Young professional in IFSCA",
-     "es": "Advertisement for the position of Senior Consultant, Consultant Grade-I, and Young professional in IFSCA"
+     "en": "IFSCA cautions regulated entities on heightened cyber threat environment",
+     "es": "IFSCA cautions regulated entities on heightened cyber threat environment"
     },
     {
-     "title": "Result of Vacancy Notification dated 16.09.2026",
-     "url": "https://ifsca.gov.in/Career/Index?MId=VVtP8RKkDCY=",
+     "title": "Frequently Asked Questions (FAQs) on Complaint Handling and Grievance Redressal by Regulated Entities in the IFSC",
+     "url": "https://ifsca.gov.in/Legal/Index?MId=dHD-v2N1RMo=",
      "lang": "en",
-     "en": "Result of Vacancy Notification dated 16.09.2026",
-     "es": "Result of Vacancy Notification dated 16.09.2026"
+     "en": "Frequently Asked Questions (FAQs) on Complaint Handling and Grievance Redressal by Regulated Entities in the IFSC",
+     "es": "Frequently Asked Questions (FAQs) on Complaint Handling and Grievance Redressal by Regulated Entities in the IFSC"
     }
    ],
    "error": ""
@@ -617,8 +581,29 @@
    "source": "https://www.isc.gov.iq/en/news",
    "items": [
     {
+     "title": "Invitation to Attend the General Assembly Meeting",
+     "url": "https://www.isc.gov.iq/en/news/3688",
+     "lang": "en",
+     "en": "Invitation to Attend the General Assembly Meeting",
+     "es": "Invitation to Attend the General Assembly Meeting"
+    },
+    {
+     "title": "Transfer of Trading Activities to the Regular Market Platform",
+     "url": "https://www.isc.gov.iq/en/news/3686",
+     "lang": "en",
+     "en": "Transfer of Trading Activities to the Regular Market Platform",
+     "es": "Transfer of Trading Activities to the Regular Market Platform"
+    },
+    {
+     "title": "Financial Disclosures",
+     "url": "https://www.isc.gov.iq/en/news/3685",
+     "lang": "es",
+     "en": "Financial Disclosures",
+     "es": "Financial Disclosures"
+    },
+    {
      "title": "Unapproved Minutes of the General Assembly Meeting",
-     "url": "https://www.isc.gov.iq/en/news/3681",
+     "url": "https://www.isc.gov.iq/en/news/3683",
      "lang": "en",
      "en": "Unapproved Minutes of the General Assembly Meeting",
      "es": "Unapproved Minutes of the General Assembly Meeting"
@@ -629,27 +614,6 @@
      "lang": "en",
      "en": "Approved Minutes of the General Assembly Meeting",
      "es": "Approved Minutes of the General Assembly Meeting"
-    },
-    {
-     "title": "Iraqi Securities Commission Amends the Regulations Governing the Trading Activities of Non-Iraqi Investors",
-     "url": "https://www.isc.gov.iq/en/news/3678",
-     "lang": "en",
-     "en": "Iraqi Securities Commission Amends the Regulations Governing the Trading Activities of Non-Iraqi Investors",
-     "es": "Iraqi Securities Commission Amends the Regulations Governing the Trading Activities of Non-Iraqi Investors"
-    },
-    {
-     "title": "Invitation to Attend the General Assembly Meeting",
-     "url": "https://www.isc.gov.iq/en/news/3676",
-     "lang": "en",
-     "en": "Invitation to Attend the General Assembly Meeting",
-     "es": "Invitation to Attend the General Assembly Meeting"
-    },
-    {
-     "title": "Iraqi Securities Commission Decides to Amend the Price Change Limit for Traded Shares to (10%)",
-     "url": "https://www.isc.gov.iq/en/news/3673",
-     "lang": "en",
-     "en": "Iraqi Securities Commission Decides to Amend the Price Change Limit for Traded Shares to (10%)",
-     "es": "Iraqi Securities Commission Decides to Amend the Price Change Limit for Traded Shares to (10%)"
     }
    ],
    "error": ""
@@ -746,6 +710,20 @@
    "source": "https://www.labuanfsa.gov.my/general-info/media",
    "items": [
     {
+     "title": "Integrity Principles & Standards",
+     "url": "https://www.labuanfsa.gov.my/general-info/who-we-are/integrity-principles-standards",
+     "lang": "en",
+     "en": "Integrity Principles & Standards",
+     "es": "Integrity Principles & Standards"
+    },
+    {
+     "title": "Strategic Partnerships",
+     "url": "https://www.labuanfsa.gov.my/general-info/who-we-are/strategic-partnerships",
+     "lang": "en",
+     "en": "Strategic Partnerships",
+     "es": "Strategic Partnerships"
+    },
+    {
      "title": "Management Directory",
      "url": "https://www.labuanfsa.gov.my/general-info/who-we-are/the-regulator/management-directory",
      "lang": "en",
@@ -765,20 +743,6 @@
      "lang": "en",
      "en": "Nomination & Remuneration Committee (NRC)",
      "es": "Nomination & Remuneration Committee (NRC)"
-    },
-    {
-     "title": "Integrity Principles & Standards",
-     "url": "https://www.labuanfsa.gov.my/general-info/who-we-are/integrity-principles-standards",
-     "lang": "en",
-     "en": "Integrity Principles & Standards",
-     "es": "Integrity Principles & Standards"
-    },
-    {
-     "title": "Strategic Partnerships",
-     "url": "https://www.labuanfsa.gov.my/general-info/who-we-are/strategic-partnerships",
-     "lang": "en",
-     "en": "Strategic Partnerships",
-     "es": "Strategic Partnerships"
     }
    ],
    "error": ""
@@ -862,7 +826,7 @@
     {
      "title": "Announcement No. 97",
      "url": "https://www.cma.gov.lb/announcement-no-97/",
-     "lang": "fr",
+     "lang": "en",
      "en": "Announcement No. 97",
      "es": "Announcement No. 97"
     }
@@ -925,6 +889,13 @@
    "source": "https://www.bancomoc.mz/en/media/highlights/",
    "items": [
     {
+     "title": "Wednesday, 30 December 2026 PRIME RATE AND STANDARDISED CREDIT SPREAD – JANUARY 2027 The Mozambican Banking Association (AMB) announces the Reference Rate, the Cost Premium, and the Prime Rate applicable for January 2027.",
+     "url": "https://www.bancomoc.mz/en/media/highlights/prime-rate-and-standardised-credit-spread-january-2027/",
+     "lang": "en",
+     "en": "Wednesday, 30 December 2026 PRIME RATE AND STANDARDISED CREDIT SPREAD – JANUARY 2027 The Mozambican Banking Association (AMB) announces the Reference Rate, the Cost Premium, and the Prime Rate applicable for January 2027.",
+     "es": "Wednesday, 30 December 2026 PRIME RATE AND STANDARDISED CREDIT SPREAD – JANUARY 2027 The Mozambican Banking Association (AMB) announces the Reference Rate, the Cost Premium, and the Prime Rate applicable for January 2027."
+    },
+    {
      "title": "Wednesday, 23 December 2026 ENCERRAMENTO DO MUSEU NOS DIAS 26 DE DEZEMBRO DE 2026 E 2 DE JANEIRO DE 2027 Comunica-se aos estimados visitantes que o Museu Banco de Moçambique estará encerrado ao público",
      "url": "https://www.bancomoc.mz/en/media/highlights/encerramento-do-museu-nos-dias-26-de-dezembro-de-2026-e-2-de-janeiro-de-2027/",
      "lang": "pt",
@@ -975,6 +946,13 @@
      "es": "नेपाल धितोपत्र बोर्ड Securities Board of Nepal"
     },
     {
+     "title": "नेपाल धितोपत्र बोर्ड तथा गैरआवासीय नेपाली संघका पदाधिकारीबीच छलफल तथा अन्तरक्रिया कार्यक्रम सम्पन्न।",
+     "url": "https://www.sebon.gov.np/news/नेपाल-धितोपत्र-बोर्ड-तथा-गैरआवासीय-नेपाली-संघका-पदाधिकारीबीच-छलफल-तथा-अन्तरक्रिया-कार्यक्रम-सम्पन्न।1",
+     "lang": "ne",
+     "en": "नेपाल धितोपत्र बोर्ड तथा गैरआवासीय नेपाली संघका पदाधिकारीबीच छलफल तथा अन्तरक्रिया कार्यक्रम सम्पन्न।",
+     "es": "नेपाल धितोपत्र बोर्ड तथा गैरआवासीय नेपाली संघका पदाधिकारीबीच छलफल तथा अन्तरक्रिया कार्यक्रम सम्पन्न।"
+    },
+    {
      "title": "कानून व्यवसायी तथा न्याय क्षेत्रका सरोकारवालाहरूका लागि पूँजी बजारसम्बन्धी प्रशिक्षण तथा अन्तरक्रिया कार्यक्रम सम्पन्न",
      "url": "https://www.sebon.gov.np/news/कानून-व्यवसायी-तथा-न्याय-क्षेत्रका-सरोकारवालाहरूका-लागि-पूँजी-बजारसम्बन्धी-प्रशिक्षण-तथा-अन्तरक्रिया-कार्यक्रम-सम्पन्न",
      "lang": "ne",
@@ -994,13 +972,6 @@
      "lang": "ne",
      "en": "प्राथमिक पुँजी बजारमा बजारमुखी मूल्य प्रणालीमा आधारित सार्वजनिक निष्काशन व्यवस्थापन तथा सञ्चालनका लागि नीति सार्वजनिक गरिएको सम्बन्धमा।(मिति २०८३।०८।२५)",
      "es": "प्राथमिक पुँजी बजारमा बजारमुखी मूल्य प्रणालीमा आधारित सार्वजनिक निष्काशन व्यवस्थापन तथा सञ्चालनका लागि नीति सार्वजनिक गरिएको सम्बन्धमा।(मिति २०८३।०८।२५)"
-    },
-    {
-     "title": "नेपालमा एक्सचेन्ज ट्रेडेड फण्ड (इटिएफ) नियमनसम्बन्धी अवधारणापत्र, २०८३ तयार ।",
-     "url": "https://www.sebon.gov.np/news/नेपालमा-एक्सचेन्ज-ट्रेडेड-फण्ड-इटिएफ-नियमनसम्बन्धी-अवधारणापत्र-२०८३-तयार-।",
-     "lang": "ne",
-     "en": "नेपालमा एक्सचेन्ज ट्रेडेड फण्ड (इटिएफ) नियमनसम्बन्धी अवधारणापत्र, २०८३ तयार ।",
-     "es": "नेपालमा एक्सचेन्ज ट्रेडेड फण्ड (इटिएफ) नियमनसम्बन्धी अवधारणापत्र, २०८३ तयार ।"
     }
    ],
    "error": ""
@@ -1192,7 +1163,7 @@
     {
      "title": "Register a Local Company",
      "url": "https://www.vfsc.vu/register-a-local-company/",
-     "lang": "en",
+     "lang": "ca",
      "en": "Register a Local Company",
      "es": "Register a Local Company"
     }
@@ -1293,7 +1264,7 @@
     {
      "title": "Verifikoni Statusin e Dosjes sÃ« DÃ«mit",
      "url": "https://amf.gov.al/vdws.asp",
-     "lang": "et",
+     "lang": "sq",
      "en": "Verifikoni Statusin e Dosjes sÃ« DÃ«mit",
      "es": "Verifikoni Statusin e Dosjes sÃ« DÃ«mit"
     },
@@ -1449,27 +1420,6 @@
      "es": "Sistema de Difusão de Informação"
     },
     {
-     "title": "Publicado a 24 Dez 2026 CMC disponibiliza Instrução nº 05/CMC/12-26, de 24 de Dezembro Informa-se que está disponível para consulta a Instrução nº 05/CMC/12-26, de 24 de Dezembro, referente aos Procedimentos para a Liquidação da Taxa de…",
-     "url": "https://www.cmc.ao/node/2674",
-     "lang": "pt",
-     "en": "Publicado a 24 Dez 2026 CMC disponibiliza Instrução nº 05/CMC/12-26, de 24 de Dezembro Informa-se que está disponível para consulta a Instrução nº 05/CMC/12-26, de 24 de Dezembro, referente aos Procedimentos para a Liquidação da Taxa de…",
-     "es": "Publicado a 24 Dez 2026 CMC disponibiliza Instrução nº 05/CMC/12-26, de 24 de Dezembro Informa-se que está disponível para consulta a Instrução nº 05/CMC/12-26, de 24 de Dezembro, referente aos Procedimentos para a Liquidação da Taxa de…"
-    },
-    {
-     "title": "Publicado a 24 Dez 2026 CMC disponibiliza Instrução nº 04/CMC/12-26, de 18 de Dezembro Informa-se que está disponível para consulta a Instrução nº 04/CMC/12-26 referente aos Procedimentos a Adoptar pelos Agentes de Intermediação para a…",
-     "url": "https://www.cmc.ao/node/2673",
-     "lang": "pt",
-     "en": "Publicado a 24 Dez 2026 CMC disponibiliza Instrução nº 04/CMC/12-26, de 18 de Dezembro Informa-se que está disponível para consulta a Instrução nº 04/CMC/12-26 referente aos Procedimentos a Adoptar pelos Agentes de Intermediação para a…",
-     "es": "Publicado a 24 Dez 2026 CMC disponibiliza Instrução nº 04/CMC/12-26, de 18 de Dezembro Informa-se que está disponível para consulta a Instrução nº 04/CMC/12-26 referente aos Procedimentos a Adoptar pelos Agentes de Intermediação para a…"
-    },
-    {
-     "title": "Publicado a 22 Dez 2026 CMC disponibiliza Relatório Final do Processo de Consulta Pública n.º 3/2025 Está disponível para consulta o Relatório Final do Processo de Consulta Pública N.º3/25 Em conformidade com o disposto no Ponto XI da Carta de…",
-     "url": "https://www.cmc.ao/node/2671",
-     "lang": "pt",
-     "en": "Publicado a 22 Dez 2026 CMC disponibiliza Relatório Final do Processo de Consulta Pública n.º 3/2025 Está disponível para consulta o Relatório Final do Processo de Consulta Pública N.º3/25 Em conformidade com o disposto no Ponto XI da Carta de…",
-     "es": "Publicado a 22 Dez 2026 CMC disponibiliza Relatório Final do Processo de Consulta Pública n.º 3/2025 Está disponível para consulta o Relatório Final do Processo de Consulta Pública N.º3/25 Em conformidade com o disposto no Ponto XI da Carta de…"
-    },
-    {
      "title": "Mais conteúdos recomendados",
      "url": "https://www.cmc.ao/noticias",
      "lang": "pt",
@@ -1593,6 +1543,27 @@
    "source": "https://www.fma.gv.at/en/category/news-en/press-release/",
    "items": [
     {
+     "title": "From inflation to the stock market: the FMA explains how indices influence everyday life",
+     "url": "https://www.fma.gv.at/en/from-inflation-to-the-stock-market-the-fma-explains-how-indices-influence-everyday-life/",
+     "lang": "en",
+     "en": "From inflation to the stock market: the FMA explains how indices influence everyday life",
+     "es": "From inflation to the stock market: the FMA explains how indices influence everyday life"
+    },
+    {
+     "title": "FMA Report: Austria’s insurers in a robust position, drought-related claims impact profits in third quarter",
+     "url": "https://www.fma.gv.at/en/fma-report-austrias-insurers-in-a-robust-position-drought-related-claims-impact-profits-in-third-quarter/",
+     "lang": "en",
+     "en": "FMA Report: Austria’s insurers in a robust position, drought-related claims impact profits in third quarter",
+     "es": "FMA Report: Austria’s insurers in a robust position, drought-related claims impact profits in third quarter"
+    },
+    {
+     "title": "From 2027 the FMA will also be responsible for approval of investment prospectuses",
+     "url": "https://www.fma.gv.at/en/from-2027-the-fma-will-also-be-responsible-for-approval-of-investment-prospectuses/",
+     "lang": "en",
+     "en": "From 2027 the FMA will also be responsible for approval of investment prospectuses",
+     "es": "From 2027 the FMA will also be responsible for approval of investment prospectuses"
+    },
+    {
      "title": "The FMA warns against offerings by Tavreskol",
      "url": "https://www.fma.gv.at/en/the-fma-warns-against-offerings-by-tavreskol/",
      "lang": "en",
@@ -1605,27 +1576,6 @@
      "lang": "en",
      "en": "The FMA warns against offerings by Mardueñal",
      "es": "The FMA warns against offerings by Mardueñal"
-    },
-    {
-     "title": "FMA and OeNB set out their expectations for financial undertakings preparing for the transition to post-quantum cryptography",
-     "url": "https://www.fma.gv.at/en/fma-and-oenb-set-out-their-expectations-for-financial-undertakings-preparing-for-the-transition-to-post-quantum-cryptography/",
-     "lang": "en",
-     "en": "FMA and OeNB set out their expectations for financial undertakings preparing for the transition to post-quantum cryptography",
-     "es": "FMA and OeNB set out their expectations for financial undertakings preparing for the transition to post-quantum cryptography"
-    },
-    {
-     "title": "FMA Report: Pension and corporate provision companies managed €57.6 bn in assets in Q3 2026",
-     "url": "https://www.fma.gv.at/en/fma-report-pension-and-corporate-provision-companies-managed-e57-6-bn-in-assets-in-q3-2026/",
-     "lang": "en",
-     "en": "FMA Report: Pension and corporate provision companies managed €57.6 bn in assets in Q3 2026",
-     "es": "FMA Report: Pension and corporate provision companies managed €57.6 bn in assets in Q3 2026"
-    },
-    {
-     "title": "Announcement: FMA imposes sanction on VakifBank International AG for a breach of due diligence obligations for the prevention of money laundering and terrorist financing",
-     "url": "https://www.fma.gv.at/en/announcement-fma-imposes-sanction-on-vakifbank-international-ag-for-a-breach-of-due-diligence-obligations-for-the-prevention-of-money-laundering-and-terrorist-financing/",
-     "lang": "en",
-     "en": "Announcement: FMA imposes sanction on VakifBank International AG for a breach of due diligence obligations for the prevention of money laundering and terrorist financing",
-     "es": "Announcement: FMA imposes sanction on VakifBank International AG for a breach of due diligence obligations for the prevention of money laundering and terrorist financing"
     }
    ],
    "error": ""
@@ -1635,6 +1585,13 @@
    "jurisdiction": "Bahamas",
    "source": "https://www.scb.gov.bs/news/",
    "items": [
+    {
+     "title": "IOEAMA UNSCR Ref SC16561 ISIL (Da’esh) and Al-Qaida 29 December 2026",
+     "url": "https://scb.gov.bs/wp-content/uploads/2026/12/IOEAMA-Notice-ISIL-Daesh-and-Al-Qaida-SC16561-29-December-2026.pdf#new_tab",
+     "lang": "en",
+     "en": "IOEAMA UNSCR Ref SC16561 ISIL (Da’esh) and Al-Qaida 29 December 2026",
+     "es": "IOEAMA UNSCR Ref SC16561 ISIL (Da’esh) and Al-Qaida 29 December 2026"
+    },
     {
      "title": "Notice to Financial Institutions – Maintenance Closure of AEOI Portal",
      "url": "https://scb.gov.bs/?p=12748#new_tab",
@@ -1662,13 +1619,6 @@
      "lang": "en",
      "en": "IOEAMA UNSCR Ref SC16516 ISIL (Da’esh) and AI-Qaida 20 November 2026",
      "es": "IOEAMA UNSCR Ref SC16516 ISIL (Da’esh) and AI-Qaida 20 November 2026"
-    },
-    {
-     "title": "IOEAMA UNSCR Ref SC16515 ISIL (Da’esh) and AI-Qaida 20 November 2026",
-     "url": "https://scb.gov.bs/?p=12719#new_tab",
-     "lang": "en",
-     "en": "IOEAMA UNSCR Ref SC16515 ISIL (Da’esh) and AI-Qaida 20 November 2026",
-     "es": "IOEAMA UNSCR Ref SC16515 ISIL (Da’esh) and AI-Qaida 20 November 2026"
     }
    ],
    "error": ""
@@ -1894,6 +1844,20 @@
      "es": "Često postavljana pitanja"
     },
     {
+     "title": "Obavještenje za javnost",
+     "url": "https://www.komvp.gov.ba/obavjestenja/693/obavjestenje-za-javnost",
+     "lang": "hr",
+     "en": "Obavještenje za javnost",
+     "es": "Obavještenje za javnost"
+    },
+    {
+     "title": "Više informacija chevron_right",
+     "url": "https://www.komvp.gov.ba/obavjestenja/693/obavjestenje-za-javnost",
+     "lang": "sl",
+     "en": "Više informacija chevron_right",
+     "es": "Više informacija chevron_right"
+    },
+    {
      "title": "Odgađa se obavezna obuka za učesnike na tržištu",
      "url": "https://www.komvp.gov.ba/obavjestenja/692/odgada-se-obavezna-obuka-za-ucesnike-na-trzistu",
      "lang": "hr",
@@ -1901,25 +1865,11 @@
      "es": "Odgađa se obavezna obuka za učesnike na tržištu"
     },
     {
-     "title": "Više informacija chevron_right",
-     "url": "https://www.komvp.gov.ba/obavjestenja/692/odgada-se-obavezna-obuka-za-ucesnike-na-trzistu",
-     "lang": "en",
-     "en": "Više informacija chevron_right",
-     "es": "Više informacija chevron_right"
-    },
-    {
      "title": "Upozorenje građanima u vezi prijevara povezanih s kriptoulaganjima",
      "url": "https://www.komvp.gov.ba/upozorenja/689/upozorenje-gradanima-u-vezi-prijevara-povezanih-s-kriptoulaganjima",
      "lang": "hr",
      "en": "Upozorenje građanima u vezi prijevara povezanih s kriptoulaganjima",
      "es": "Upozorenje građanima u vezi prijevara povezanih s kriptoulaganjima"
-    },
-    {
-     "title": "Komisija potpisala sporazum o saradnji s Hrvatskom agencijom za nadzor financijskih usluga",
-     "url": "https://www.komvp.gov.ba/novosti/677/komisija-potpisala-sporazum-o-saradnji-s-hrvatskom-agencijom-za-nadzor-financijskih-usluga",
-     "lang": "hr",
-     "en": "Komisija potpisala sporazum o saradnji s Hrvatskom agencijom za nadzor financijskih usluga",
-     "es": "Komisija potpisala sporazum o saradnji s Hrvatskom agencijom za nadzor financijskih usluga"
     }
    ],
    "error": ""
@@ -1951,32 +1901,32 @@
    "source": "https://www.bdcb.gov.bn",
    "items": [
     {
-     "title": "Brunei Darussalam's New Family Banknotes Series Receives International Recognition",
-     "url": "https://www.bdcb.gov.bn/publications/details?id=01makp5r26qryg6gqcxrtwmht0",
+     "title": "Brunei Darussalam's Residential Property Price Index (RPPI) for the Third Quarter of 2026 (Q3 2026)",
+     "url": "https://www.bdcb.gov.bn/publications/details?id=01mb5j9srxc6g3f4wnb9eeeats",
      "lang": "en",
-     "en": "Brunei Darussalam's New Family Banknotes Series Receives International Recognition",
-     "es": "Brunei Darussalam's New Family Banknotes Series Receives International Recognition"
+     "en": "Brunei Darussalam's Residential Property Price Index (RPPI) for the Third Quarter of 2026 (Q3 2026)",
+     "es": "Brunei Darussalam's Residential Property Price Index (RPPI) for the Third Quarter of 2026 (Q3 2026)"
     },
     {
-     "title": "Brunei Darussalam Central Bank Reinforces Cybersecurity Vigilance Across The Financial Sector",
-     "url": "https://www.bdcb.gov.bn/publications/details?id=01maknrq87qx59p4pdpx95byza",
+     "title": "BDCB Policy Statement 2/2026",
+     "url": "https://www.bdcb.gov.bn/publications/details?id=01mb5e8hkmqdhctgkvws2hhcg3",
      "lang": "en",
-     "en": "Brunei Darussalam Central Bank Reinforces Cybersecurity Vigilance Across The Financial Sector",
-     "es": "Brunei Darussalam Central Bank Reinforces Cybersecurity Vigilance Across The Financial Sector"
+     "en": "BDCB Policy Statement 2/2026",
+     "es": "BDCB Policy Statement 2/2026"
     },
     {
-     "title": "Business Sentiment Index (BSI) For Brunei Darussalam for October 2026",
-     "url": "https://www.bdcb.gov.bn/publications/details?id=01magegjes8j76hgcvkenxy6e1",
+     "title": "BDCB Strengthens Regulatory Framework For Money-Changing, Virtual Asset Exchange and Remittance Businesses in Brunei Darussalam",
+     "url": "https://www.bdcb.gov.bn/publications/details?id=01mb2zbt4ayrzbcang9ekn1p89",
      "lang": "en",
-     "en": "Business Sentiment Index (BSI) For Brunei Darussalam for October 2026",
-     "es": "Business Sentiment Index (BSI) For Brunei Darussalam for October 2026"
+     "en": "BDCB Strengthens Regulatory Framework For Money-Changing, Virtual Asset Exchange and Remittance Businesses in Brunei Darussalam",
+     "es": "BDCB Strengthens Regulatory Framework For Money-Changing, Virtual Asset Exchange and Remittance Businesses in Brunei Darussalam"
     },
     {
-     "title": "BDCB Holds Industry Dialogue on The White Paper on Islamic Finance Strategies for Brunei Darussalam 2026 - 2030",
-     "url": "https://www.bdcb.gov.bn/publications/details?id=01magwzvt17yd0cdnw4dfqncv0",
+     "title": "Successful Issuance of BDCB Islamic Bills 278th Series",
+     "url": "https://www.bdcb.gov.bn/publications/details?id=01max65jymefv6mp8dc6hg3nv8",
      "lang": "en",
-     "en": "BDCB Holds Industry Dialogue on The White Paper on Islamic Finance Strategies for Brunei Darussalam 2026 - 2030",
-     "es": "BDCB Holds Industry Dialogue on The White Paper on Islamic Finance Strategies for Brunei Darussalam 2026 - 2030"
+     "en": "Successful Issuance of BDCB Islamic Bills 278th Series",
+     "es": "Successful Issuance of BDCB Islamic Bills 278th Series"
     },
     {
      "title": "Keynote Address by YB Dato Seri Setia Awang Haji Ahmaddin bin Haji Abdul Rahman, Coordinating Minister for Social Policies and Manpower and Minister of Home Affairs at the Muzakarah Syariah Kewangan Islam 2026",
@@ -2060,7 +2010,7 @@
     {
      "title": "Economic and Financial Indicators",
      "url": "https://www.bcv.cv/en/Estatisticas/Quadros%20Estatisticos/Principais%20Indicadores/Paginas/PrincipaisIndicadoresdaEconomiaCaboVerdiana.aspx",
-     "lang": "en",
+     "lang": "it",
      "en": "Economic and Financial Indicators",
      "es": "Economic and Financial Indicators"
     },
@@ -2166,18 +2116,18 @@
    "source": "https://www.cmfchile.cl/portal/prensa/615/w3-channel.html",
    "items": [
     {
-     "title": "CMF inicia consulta pública sobre ajustes normativos y técnicos al Sistema de Finanzas Abiertas",
-     "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800:CMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+     "title": "CMF publica el Informe Financiero del Mercado Asegurador",
+     "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115912:CMF-publica-el-Informe-Financiero-del-Mercado-Asegurador",
      "lang": "es",
-     "en": "CMF inicia consulta pública sobre ajustes normativos y técnicos al Sistema de Finanzas Abiertas",
-     "es": "CMF inicia consulta pública sobre ajustes normativos y técnicos al Sistema de Finanzas Abiertas"
+     "en": "CMF publica el Informe Financiero del Mercado Asegurador",
+     "es": "CMF publica el Informe Financiero del Mercado Asegurador"
     },
     {
-     "title": "CMF crea una Dirección General de Desarrollo de Mercado",
-     "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115731:CMF-crea-una-Direccion-General-de-Desarrollo-de-Mercado",
+     "title": "CMF presenta la 9ª versión del Informe Anual de Estadísticas Regionales del Sector Financiero",
+     "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115910:CMF-presenta-la-9-version-del-Informe-Anual-de-Estadisticas-Regionales-del-Sector-Financiero",
      "lang": "es",
-     "en": "CMF crea una Dirección General de Desarrollo de Mercado",
-     "es": "CMF crea una Dirección General de Desarrollo de Mercado"
+     "en": "CMF presenta la 9ª versión del Informe Anual de Estadísticas Regionales del Sector Financiero",
+     "es": "CMF presenta la 9ª versión del Informe Anual de Estadísticas Regionales del Sector Financiero"
     },
     {
      "title": "Jornada Informativa de la Propuesta Normativa de Programas e Iniciativas de Educación Financiera.",
@@ -2208,7 +2158,7 @@
    "jurisdiction": "China",
    "source": "https://www.csrc.gov.cn/csrc_en/c102030/common_list.shtml",
    "items": [],
-   "error": "sin titulares en el HTML"
+   "error": "ConnectTimeout HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with"
   },
   {
    "institution": "Financial Supervisory Commission",
@@ -2251,11 +2201,11 @@
      "es": "Comunicados de prensa"
     },
     {
-     "title": "Superfinanciera y GGGI presentan guía para fortalecer la gestión de riesgos ambientales, sociales y climáticos en el sistema financiero colombiano",
-     "url": "https://www.superfinanciera.gov.co/10116372",
+     "title": "Superfinanciera divulga las tarifas máximas del SOAT para 2027",
+     "url": "https://www.superfinanciera.gov.co/10116377",
      "lang": "es",
-     "en": "Superfinanciera y GGGI presentan guía para fortalecer la gestión de riesgos ambientales, sociales y climáticos en el sistema financiero colombiano",
-     "es": "Superfinanciera y GGGI presentan guía para fortalecer la gestión de riesgos ambientales, sociales y climáticos en el sistema financiero colombiano"
+     "en": "Superfinanciera divulga las tarifas máximas del SOAT para 2027",
+     "es": "Superfinanciera divulga las tarifas máximas del SOAT para 2027"
     }
    ],
    "error": ""
@@ -2417,11 +2367,11 @@
      "es": "AML, CTF & Sanctions Compliance"
     },
     {
-     "title": "Regulatory Framework",
-     "url": "https://www.dfsa.ae/what-we-do/aml-ctf-sanctions-compliance/regulatory-framework",
+     "title": "Authorisation Services",
+     "url": "https://www.dfsa.ae/what-we-do/authorisation-services/overview",
      "lang": "en",
-     "en": "Regulatory Framework",
-     "es": "Regulatory Framework"
+     "en": "Authorisation Services",
+     "es": "Authorisation Services"
     }
    ],
    "error": ""
@@ -2429,7 +2379,7 @@
   {
    "institution": "Superintendencia del Mercado de Valores",
    "jurisdiction": "Dominican Republic",
-   "source": "https://simv.gob.do",
+   "source": "https://simv.gob.do/noticias/",
    "items": [
     {
      "title": "SIMV y OCDE presentan informe con iniciativas para fortalecer el mercado de valores dominicano",
@@ -2669,39 +2619,39 @@
    "source": "https://nbg.gov.ge/en/media/news",
    "items": [
     {
-     "title": "NBG ANALYTICAL REPORTS",
+     "title": "International Investment Position of Georgi",
+     "url": "https://nbg.gov.ge/en/media/news/international-investment-position-of-georgi",
+     "lang": "en",
+     "en": "International Investment Position of Georgi",
+     "es": "International Investment Position of Georgi"
+    },
+    {
+     "title": "Gross External Debt of Georgia Gross external debt statistics are harmonized with BOP statistics. They include both public sector (general government, public corporations and national 30 December, 2026",
+     "url": "https://nbg.gov.ge/en/media/news/gross-external-debt-of-geor-65",
+     "lang": "en",
+     "en": "Gross External Debt of Georgia Gross external debt statistics are harmonized with BOP statistics. They include both public sector (general government, public corporations and national 30 December, 2026",
+     "es": "Gross External Debt of Georgia Gross external debt statistics are harmonized with BOP statistics. They include both public sector (general government, public corporations and national 30 December, 2026"
+    },
+    {
+     "title": "Balance of Payments of Georgia (III Quarter 2026) The release is prepared in accordance with the methodology of the IMF’s Balance of Payments Manual, Fifth Edition (BPM5).In the 30 December, 2026",
+     "url": "https://nbg.gov.ge/en/media/news/balance-of-payments-of-georgia-iii-quarter-2026",
+     "lang": "en",
+     "en": "Balance of Payments of Georgia (III Quarter 2026) The release is prepared in accordance with the methodology of the IMF’s Balance of Payments Manual, Fifth Edition (BPM5).In the 30 December, 2026",
+     "es": "Balance of Payments of Georgia (III Quarter 2026) The release is prepared in accordance with the methodology of the IMF’s Balance of Payments Manual, Fifth Edition (BPM5).In the 30 December, 2026"
+    },
+    {
+     "title": "The National Bank of Georgia Issues Collector Coin Dedicated to Georgian Radio Broadcasting in Georgia dates back a century. Several generations of radio journalists have created a national treasure preserved in the 30 December, 2026",
+     "url": "https://nbg.gov.ge/en/media/news/the-national-bank-of-georgia-issues-collector-coin-dedicated-to-georgian-radio",
+     "lang": "en",
+     "en": "The National Bank of Georgia Issues Collector Coin Dedicated to Georgian Radio Broadcasting in Georgia dates back a century. Several generations of radio journalists have created a national treasure preserved in the 30 December, 2026",
+     "es": "The National Bank of Georgia Issues Collector Coin Dedicated to Georgian Radio Broadcasting in Georgia dates back a century. Several generations of radio journalists have created a national treasure preserved in the 30 December, 2026"
+    },
+    {
+     "title": "NBG ANALYTICAL REPORTS To enhance analytical communication, the National Bank of Georgia continues to publish the Current Macroeconomic Review and the Financial Sector 25 December, 2026",
      "url": "https://nbg.gov.ge/en/media/news/nbg-analytical-rep-109",
-     "lang": "de",
-     "en": "NBG ANALYTICAL REPORTS",
-     "es": "NBG ANALYTICAL REPORTS"
-    },
-    {
-     "title": "Current Tendencies of Commercial Banks Loan Portfolio and Deposits in November The National Bank of Georgia publishes interactive press releases about current tendencies of resident commercial banks loan portfolio and deposits 25 December, 2026",
-     "url": "https://nbg.gov.ge/en/media/news/current-tendencies-of-commercial-banks-loan-portfolio-and-deposits-in-novemb-6",
      "lang": "en",
-     "en": "Current Tendencies of Commercial Banks Loan Portfolio and Deposits in November The National Bank of Georgia publishes interactive press releases about current tendencies of resident commercial banks loan portfolio and deposits 25 December, 2026",
-     "es": "Current Tendencies of Commercial Banks Loan Portfolio and Deposits in November The National Bank of Georgia publishes interactive press releases about current tendencies of resident commercial banks loan portfolio and deposits 25 December, 2026"
-    },
-    {
-     "title": "National Bank of Georgia Issues Collector Coin Dedicated to the National Academy of Sciences of Georgia 2026 marks the 85th anniversary of the founding of the National Academy of Sciences of Georgia. To highlight the importance 25 December, 2026",
-     "url": "https://nbg.gov.ge/en/media/news/national-bank-of-georgia-issues-collector-coin-dedicated-to-the-national-academy-of-scienc",
-     "lang": "en",
-     "en": "National Bank of Georgia Issues Collector Coin Dedicated to the National Academy of Sciences of Georgia 2026 marks the 85th anniversary of the founding of the National Academy of Sciences of Georgia. To highlight the importance 25 December, 2026",
-     "es": "National Bank of Georgia Issues Collector Coin Dedicated to the National Academy of Sciences of Georgia 2026 marks the 85th anniversary of the founding of the National Academy of Sciences of Georgia. To highlight the importance 25 December, 2026"
-    },
-    {
-     "title": "National Bank of Georgia Presents Study on the Returns and Risks of Investment Products The Securities Market Supervision Department of the National Bank of Georgia (NBG) held a roundtable meeting with capital market participants, 22 December, 2026",
-     "url": "https://nbg.gov.ge/en/media/news/national-bank-of-georgia-presents-study-on-the-returns-and-risks-of-investment-products",
-     "lang": "en",
-     "en": "National Bank of Georgia Presents Study on the Returns and Risks of Investment Products The Securities Market Supervision Department of the National Bank of Georgia (NBG) held a roundtable meeting with capital market participants, 22 December, 2026",
-     "es": "National Bank of Georgia Presents Study on the Returns and Risks of Investment Products The Securities Market Supervision Department of the National Bank of Georgia (NBG) held a roundtable meeting with capital market participants, 22 December, 2026"
-    },
-    {
-     "title": "The National Bank of Georgia raises the monetary policy rate by 0.25 percentage points to 8.5 percent On December 16, 2026, the Monetary Policy Committee of the National Bank of Georgia (NBG) decided to increase the monetary 16 December, 2026",
-     "url": "https://nbg.gov.ge/en/media/news/the-national-bank-of-georgia-raises-the-monetary-policy-rate-by-0-25-percentage-points-1",
-     "lang": "en",
-     "en": "The National Bank of Georgia raises the monetary policy rate by 0.25 percentage points to 8.5 percent On December 16, 2026, the Monetary Policy Committee of the National Bank of Georgia (NBG) decided to increase the monetary 16 December, 2026",
-     "es": "The National Bank of Georgia raises the monetary policy rate by 0.25 percentage points to 8.5 percent On December 16, 2026, the Monetary Policy Committee of the National Bank of Georgia (NBG) decided to increase the monetary 16 December, 2026"
+     "en": "NBG ANALYTICAL REPORTS To enhance analytical communication, the National Bank of Georgia continues to publish the Current Macroeconomic Review and the Financial Sector 25 December, 2026",
+     "es": "NBG ANALYTICAL REPORTS To enhance analytical communication, the National Bank of Georgia continues to publish the Current Macroeconomic Review and the Financial Sector 25 December, 2026"
     }
    ],
    "error": ""
@@ -2719,39 +2669,39 @@
    "source": "https://sec.gov.gh/category/press-release",
    "items": [
     {
-     "title": "CALL FOR FEEDBACK ON DRAFT GUIDELINES ON MARKET LEVIES FOR 2027",
-     "url": "https://sec.gov.gh/call-for-feedback-on-draft-guidelines-on-market-levies-for-2027/",
-     "lang": "de",
-     "en": "CALL FOR FEEDBACK ON DRAFT GUIDELINES ON MARKET LEVIES FOR 2027",
-     "es": "CALL FOR FEEDBACK ON DRAFT GUIDELINES ON MARKET LEVIES FOR 2027"
-    },
-    {
-     "title": "SUPPLY AND DELIVERY OF ONE (1) SPORT UTILITY VEHICLE (SUV). IFT No.: GR/SAEC/GD/0018/2026",
-     "url": "https://sec.gov.gh/supply-and-delivery-of-one-1-sport-utility-vehicle-suv/",
-     "lang": "de",
-     "en": "SUPPLY AND DELIVERY OF ONE (1) SPORT UTILITY VEHICLE (SUV). IFT No.: GR/SAEC/GD/0018/2026",
-     "es": "SUPPLY AND DELIVERY OF ONE (1) SPORT UTILITY VEHICLE (SUV). IFT No.: GR/SAEC/GD/0018/2026"
-    },
-    {
-     "title": "CALL FOR FEEDBACK ON THE DRAFT DATA REPORTING SERVICE PROVIDERS GUIDELINES 2026",
-     "url": "https://sec.gov.gh/call-for-feedback-on-the-draft-data-reporting-service-providers-guidelines-2026/",
-     "lang": "de",
-     "en": "CALL FOR FEEDBACK ON THE DRAFT DATA REPORTING SERVICE PROVIDERS GUIDELINES 2026",
-     "es": "CALL FOR FEEDBACK ON THE DRAFT DATA REPORTING SERVICE PROVIDERS GUIDELINES 2026"
-    },
-    {
-     "title": "GUIDELINES FOR LEGAL PRACTITIONERS/ LAWYERS PROVIDING LEGAL SERVICES IN THE CAPITAL MARKET",
-     "url": "https://sec.gov.gh/guidelines-for-legal-practitioners-lawyers-providing-legal-services-in-the-capital-market/",
+     "title": "GENERAL GUIDELINE ON MARKET CONDUCT FOR VIRTUAL ASSET SERVICE PROVIDERS",
+     "url": "https://sec.gov.gh/general-guideline-on-market-conduct-for-virtual-asset-service-providers/",
      "lang": "en",
-     "en": "GUIDELINES FOR LEGAL PRACTITIONERS/ LAWYERS PROVIDING LEGAL SERVICES IN THE CAPITAL MARKET",
-     "es": "GUIDELINES FOR LEGAL PRACTITIONERS/ LAWYERS PROVIDING LEGAL SERVICES IN THE CAPITAL MARKET"
+     "en": "GENERAL GUIDELINE ON MARKET CONDUCT FOR VIRTUAL ASSET SERVICE PROVIDERS",
+     "es": "GENERAL GUIDELINE ON MARKET CONDUCT FOR VIRTUAL ASSET SERVICE PROVIDERS"
     },
     {
-     "title": "SECURITIES INDUSTRY (FOREIGN FUNDS) GUIDELINES 2026",
-     "url": "https://sec.gov.gh/securities-industry-foreign-funds-guidelines-2026/",
+     "title": "GENERAL GUIDELINE ON PRUDENTIAL REQUIREMENTS FOR VIRTUAL ASSET SERVICE PROVIDERS",
+     "url": "https://sec.gov.gh/general-guideline-on-prudential-requirements-for-virtual-asset-service-providers/",
      "lang": "de",
-     "en": "SECURITIES INDUSTRY (FOREIGN FUNDS) GUIDELINES 2026",
-     "es": "SECURITIES INDUSTRY (FOREIGN FUNDS) GUIDELINES 2026"
+     "en": "GENERAL GUIDELINE ON PRUDENTIAL REQUIREMENTS FOR VIRTUAL ASSET SERVICE PROVIDERS",
+     "es": "GENERAL GUIDELINE ON PRUDENTIAL REQUIREMENTS FOR VIRTUAL ASSET SERVICE PROVIDERS"
+    },
+    {
+     "title": "GENERAL GUIDELINE FOR REGISTRATION AND LICENSING OF VIRTUAL ASSET SERVICE PROVIDERS",
+     "url": "https://sec.gov.gh/general-guideline-for-registration-and-licensing-of-virtual-asset-service-providers/",
+     "lang": "de",
+     "en": "GENERAL GUIDELINE FOR REGISTRATION AND LICENSING OF VIRTUAL ASSET SERVICE PROVIDERS",
+     "es": "GENERAL GUIDELINE FOR REGISTRATION AND LICENSING OF VIRTUAL ASSET SERVICE PROVIDERS"
+    },
+    {
+     "title": "DIRECTIVE TO ALL MARKET OPERATORS ON MANDATORY INVOICE GENERATION IN THE REGULATORY COMPLIANCE PORTAL (RCP) SYSTEM AND PAYMENT USING INVOICE NUMBER",
+     "url": "https://sec.gov.gh/directive-to-all-market-operators-on-mandatory-invoice-generation-in-the-regulatory-compliance-portal-rcp-system-and-payment-using-invoice-number/",
+     "lang": "en",
+     "en": "DIRECTIVE TO ALL MARKET OPERATORS ON MANDATORY INVOICE GENERATION IN THE REGULATORY COMPLIANCE PORTAL (RCP) SYSTEM AND PAYMENT USING INVOICE NUMBER",
+     "es": "DIRECTIVE TO ALL MARKET OPERATORS ON MANDATORY INVOICE GENERATION IN THE REGULATORY COMPLIANCE PORTAL (RCP) SYSTEM AND PAYMENT USING INVOICE NUMBER"
+    },
+    {
+     "title": "SECURITIES INDUSTRY (DATA REPORTING SERVICE PROVIDERS) GUIDELINES",
+     "url": "https://sec.gov.gh/securities-industry-data-reporting-service-providers-guidelines/",
+     "lang": "de",
+     "en": "SECURITIES INDUSTRY (DATA REPORTING SERVICE PROVIDERS) GUIDELINES",
+     "es": "SECURITIES INDUSTRY (DATA REPORTING SERVICE PROVIDERS) GUIDELINES"
     }
    ],
    "error": ""
@@ -2767,8 +2717,44 @@
    "institution": "Hellenic Capital Market Commission",
    "jurisdiction": "Greece",
    "source": "http://www.hcmc.gr",
-   "items": [],
-   "error": "ConnectionError HTTPConnectionPool(host='www.hcmc.gr', port=80): Max retries exceeded with url: "
+   "items": [
+    {
+     "title": "Επιτροπή Κεφαλαιαγοράς",
+     "url": "http://www.hcmc.gr/el_GR/web/portal/home",
+     "lang": "el",
+     "en": "Επιτροπή Κεφαλαιαγοράς",
+     "es": "Επιτροπή Κεφαλαιαγοράς"
+    },
+    {
+     "title": "Αποστολή και Καθήκοντα",
+     "url": "http://www.hcmc.gr/el_GR/web/portal/duties",
+     "lang": "el",
+     "en": "Αποστολή και Καθήκοντα",
+     "es": "Αποστολή και Καθήκοντα"
+    },
+    {
+     "title": "Διοικητικό Συμβούλιο",
+     "url": "http://www.hcmc.gr/el_GR/web/portal/committee",
+     "lang": "el",
+     "en": "Διοικητικό Συμβούλιο",
+     "es": "Διοικητικό Συμβούλιο"
+    },
+    {
+     "title": "Βιογραφικά Μελών Δ.Σ.",
+     "url": "http://www.hcmc.gr/el_GR/web/portal/cv",
+     "lang": "el",
+     "en": "Βιογραφικά Μελών Δ.Σ.",
+     "es": "Βιογραφικά Μελών Δ.Σ."
+    },
+    {
+     "title": "Εκτελεστική Επιτροπή",
+     "url": "http://www.hcmc.gr/el_GR/web/portal/execom",
+     "lang": "el",
+     "en": "Εκτελεστική Επιτροπή",
+     "es": "Εκτελεστική Επιτροπή"
+    }
+   ],
+   "error": ""
   },
   {
    "institution": "Guernsey Financial Services Commission",
@@ -2871,7 +2857,7 @@
     {
      "title": "Statutes of Magyar Nemzeti Bank",
      "url": "https://www.mnb.hu/letoltes/alapito-okirat-en.pdf",
-     "lang": "hu",
+     "lang": "en",
      "en": "Statutes of Magyar Nemzeti Bank",
      "es": "Statutes of Magyar Nemzeti Bank"
     },
@@ -2928,7 +2914,7 @@
     {
      "title": "Macroprudential policy",
      "url": "https://cb.is/financial-stability/macroprudential-policy/",
-     "lang": "ro",
+     "lang": "it",
      "en": "Macroprudential policy",
      "es": "Macroprudential policy"
     }
@@ -2940,6 +2926,13 @@
    "jurisdiction": "India",
    "source": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=6&ssid=23&smid=0",
    "items": [
+    {
+     "title": "Conviction by the Special Court in the prosecution cases",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+     "lang": "en",
+     "en": "Conviction by the Special Court in the prosecution cases",
+     "es": "Conviction by the Special Court in the prosecution cases"
+    },
     {
      "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
@@ -2967,13 +2960,6 @@
      "lang": "en",
      "en": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
      "es": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework"
-    },
-    {
-     "title": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
-     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
-     "lang": "en",
-     "en": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
-     "es": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)"
     }
    ],
    "error": ""
@@ -2982,51 +2968,15 @@
    "institution": "Indonesia Financial Services Authority",
    "jurisdiction": "Indonesia",
    "source": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers",
-   "items": [
-    {
-     "title": "Press Release: OJK Sanctions Three Securities Companies and Eight Parties Related to DSSA Transactions",
-     "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Sanctions-Three-Securities-Companies-and-Eight-Parties-Related-to-DSSA-Transactions.aspx",
-     "lang": "en",
-     "en": "Press Release: OJK Sanctions Three Securities Companies and Eight Parties Related to DSSA Transactions",
-     "es": "Press Release: OJK Sanctions Three Securities Companies and Eight Parties Related to DSSA Transactions"
-    },
-    {
-     "title": "Press Release: OJK Issues Four Implementing Regulations, Strengthening Readiness of The Mineral and Strategic Commodity Exchange",
-     "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Issues-Four-Implementing-Regulations,-Strengthening-Readiness-of-The-Mineral-and-Strategic-Commodity-Exchange.aspx",
-     "lang": "en",
-     "en": "Press Release: OJK Issues Four Implementing Regulations, Strengthening Readiness of The Mineral and Strategic Commodity Exchange",
-     "es": "Press Release: OJK Issues Four Implementing Regulations, Strengthening Readiness of The Mineral and Strategic Commodity Exchange"
-    },
-    {
-     "title": "Press Release: OJK Consolidates Accounting Regulations in the Capital Market through the Issuance of POJK 25/2026",
-     "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Consolidates-Accounting-Regulations-in-the-Capital-Market-through-the-Issuance-of-POJK-25-2026.aspx",
-     "lang": "en",
-     "en": "Press Release: OJK Consolidates Accounting Regulations in the Capital Market through the Issuance of POJK 25/2026",
-     "es": "Press Release: OJK Consolidates Accounting Regulations in the Capital Market through the Issuance of POJK 25/2026"
-    },
-    {
-     "title": "Press Release: OJK Issues Regulation to Strengthen the Integrity of Financial Reporting by Financial Sector Technology Innovation, Digital Financial Asset, and Crypto Asset (IAKD) Operators",
-     "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Issues-Regulation-to-Strengthen-the-Integrity-of-Financial-Reporting-by-Financial-Sector-Technology-Innovation.aspx",
-     "lang": "en",
-     "en": "Press Release: OJK Issues Regulation to Strengthen the Integrity of Financial Reporting by Financial Sector Technology Innovation, Digital Financial Asset, and Crypto Asset (IAKD) Operators",
-     "es": "Press Release: OJK Issues Regulation to Strengthen the Integrity of Financial Reporting by Financial Sector Technology Innovation, Digital Financial Asset, and Crypto Asset (IAKD) Operators"
-    },
-    {
-     "title": "Press Release: OJK Issues Two POJK to Strengthen Supervision and Resolution of Troubled Banks",
-     "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Issues-Two-POJK-to-Strengthen-Supervision-and-Resolution-of-Troubled-Banks.aspx",
-     "lang": "en",
-     "en": "Press Release: OJK Issues Two POJK to Strengthen Supervision and Resolution of Troubled Banks",
-     "es": "Press Release: OJK Issues Two POJK to Strengthen Supervision and Resolution of Troubled Banks"
-    }
-   ],
-   "error": ""
+   "items": [],
+   "error": "ConnectTimeout HTTPSConnectionPool(host='ojk.go.id', port=443): Max retries exceeded with url: "
   },
   {
    "institution": "Securities and Exchange Organization",
    "jurisdiction": "Iran",
    "source": "https://www.seo.ir",
    "items": [],
-   "error": "ConnectTimeout HTTPSConnectionPool(host='www.seo.ir', port=443): Max retries exceeded with url:"
+   "error": "ConnectionError HTTPSConnectionPool(host='www.seo.ir', port=443): Max retries exceeded with url:"
   },
   {
    "institution": "Central Bank of Ireland",
@@ -3077,6 +3027,13 @@
    "source": "https://www.iomfsa.im/fsa-news",
    "items": [
     {
+     "title": "Sanctions Update – 31st December 2026",
+     "url": "https://www.iomfsa.im/fsa-news/2026/dec/sanctions-update-31st-december-2026/",
+     "lang": "en",
+     "en": "Sanctions Update – 31st December 2026",
+     "es": "Sanctions Update – 31st December 2026"
+    },
+    {
      "title": "Sanctions Update – 24th December 2026",
      "url": "https://www.iomfsa.im/fsa-news/2026/dec/sanctions-update-24th-december-2026/",
      "lang": "en",
@@ -3103,13 +3060,6 @@
      "lang": "en",
      "en": "Updates aimed at supporting captive insurance sector",
      "es": "Updates aimed at supporting captive insurance sector"
-    },
-    {
-     "title": "Festive office closing times 2026-27",
-     "url": "https://www.iomfsa.im/fsa-news/2026/dec/festive-office-closing-times-2026-27/",
-     "lang": "en",
-     "en": "Festive office closing times 2026-27",
-     "es": "Festive office closing times 2026-27"
     }
    ],
    "error": ""
@@ -3118,44 +3068,8 @@
    "institution": "Israel Securities Authority",
    "jurisdiction": "Israel",
    "source": "https://www.isa.gov.il/sites/ISAEng/",
-   "items": [
-    {
-     "title": "הנהלת רשות ניירות ערך",
-     "url": "https://www.new.isa.gov.il/page/authority-seniors",
-     "lang": "he",
-     "en": "הנהלת רשות ניירות ערך",
-     "es": "הנהלת רשות ניירות ערך"
-    },
-    {
-     "title": "פרוטוקולים מדיוני מליאת הרשות",
-     "url": "https://www.new.isa.gov.il/nav-index/supervised-publications/All-Protocols",
-     "lang": "he",
-     "en": "פרוטוקולים מדיוני מליאת הרשות",
-     "es": "פרוטוקולים מדיוני מליאת הרשות"
-    },
-    {
-     "title": "דוחות אחריות תאגידית",
-     "url": "https://www.new.isa.gov.il/nav-index/supervised-publications/Corporate-Reports",
-     "lang": "he",
-     "en": "דוחות אחריות תאגידית",
-     "es": "דוחות אחריות תאגידית"
-    },
-    {
-     "title": "אכיפה מנהלית ועיצומים כספיים",
-     "url": "https://www.new.isa.gov.il/page/Admin-Enforcement",
-     "lang": "he",
-     "en": "אכיפה מנהלית ועיצומים כספיים",
-     "es": "אכיפה מנהלית ועיצומים כספיים"
-    },
-    {
-     "title": "חקירות מודיעין ובקרת מסחר",
-     "url": "https://www.new.isa.gov.il/page/lobby-investigations",
-     "lang": "he",
-     "en": "חקירות מודיעין ובקרת מסחר",
-     "es": "חקירות מודיעין ובקרת מסחר"
-    }
-   ],
-   "error": ""
+   "items": [],
+   "error": "HTTPError 403 Client Error: Forbidden for url: https://www.new.isa.gov.il/en/nav-index/sup"
   },
   {
    "institution": "Commissione Nazionale per le Società e la Borsa",
@@ -3435,32 +3349,32 @@
      "es": "The Agency of the Republic of Kazakhstan for Regulation and Development of the Financial Market"
     },
     {
-     "title": "The Agency has approved an executive in the securities market",
-     "url": "https://www.gov.kz/org/ardfm/press/news/details/1355366",
+     "title": "The Agency has approved a senior executive of a second-tier bank",
+     "url": "https://www.gov.kz/org/ardfm/press/news/details/1359775",
      "lang": "en",
-     "en": "The Agency has approved an executive in the securities market",
-     "es": "The Agency has approved an executive in the securities market"
+     "en": "The Agency has approved a senior executive of a second-tier bank",
+     "es": "The Agency has approved a senior executive of a second-tier bank"
     },
     {
-     "title": "The Agency has approved the executives in the securities market",
-     "url": "https://www.gov.kz/org/ardfm/press/news/details/1353107",
+     "title": "On Granting ForteBank JSC Permission to Acquire a Significant Stake in the Capital of ForteLeasing JSC",
+     "url": "https://www.gov.kz/org/ardfm/press/news/details/1359403",
      "lang": "en",
-     "en": "The Agency has approved the executives in the securities market",
-     "es": "The Agency has approved the executives in the securities market"
+     "en": "On Granting ForteBank JSC Permission to Acquire a Significant Stake in the Capital of ForteLeasing JSC",
+     "es": "On Granting ForteBank JSC Permission to Acquire a Significant Stake in the Capital of ForteLeasing JSC"
     },
     {
-     "title": "About issuance of a license to «Orbis Fortis» Joint-Stock Company",
-     "url": "https://www.gov.kz/org/ardfm/press/news/details/1348895",
+     "title": "The Agency has approved a senior executive in the securities market",
+     "url": "https://www.gov.kz/org/ardfm/press/news/details/1357710",
      "lang": "en",
-     "en": "About issuance of a license to «Orbis Fortis» Joint-Stock Company",
-     "es": "About issuance of a license to «Orbis Fortis» Joint-Stock Company"
+     "en": "The Agency has approved a senior executive in the securities market",
+     "es": "The Agency has approved a senior executive in the securities market"
     },
     {
-     "title": "About issuance of a license to «ORKENDEU INVEST» Joint-Stock Company",
-     "url": "https://www.gov.kz/org/ardfm/press/news/details/1348867",
+     "title": "The following top executive of a second-tier bank has been approved by the Agency",
+     "url": "https://www.gov.kz/org/ardfm/press/news/details/1357620",
      "lang": "en",
-     "en": "About issuance of a license to «ORKENDEU INVEST» Joint-Stock Company",
-     "es": "About issuance of a license to «ORKENDEU INVEST» Joint-Stock Company"
+     "en": "The following top executive of a second-tier bank has been approved by the Agency",
+     "es": "The following top executive of a second-tier bank has been approved by the Agency"
     }
    ],
    "error": ""
@@ -3623,7 +3537,7 @@
     {
      "title": "Supervision & Regulation",
      "url": "https://www.fma-li.li/en/supervision-regulation",
-     "lang": "en",
+     "lang": "it",
      "en": "Supervision & Regulation",
      "es": "Supervision & Regulation"
     }
@@ -3650,6 +3564,13 @@
      "es": "List of notifications received"
     },
     {
+     "title": "CSSF Newsletter No 311 – December 2026",
+     "url": "https://www.cssf.lu/en/Document/cssf-newsletter-no-311-december-2026/",
+     "lang": "en",
+     "en": "CSSF Newsletter No 311 – December 2026",
+     "es": "CSSF Newsletter No 311 – December 2026"
+    },
+    {
      "title": "Warning concerning the fraudulent activities carried out by Luxora Digital Bank S.A.",
      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-the-fraudulent-activities-carried-out-by-luxora-digital-bank-s-a/",
      "lang": "en",
@@ -3664,18 +3585,11 @@
      "es": "Amendment of Circulars CSSF 21/789 and CSSF 21/790 relating to the self-assessment questionnaire, management letter and separate report for IFMs and UCIs"
     },
     {
-     "title": "Legal Reporting for EPs, EMEs and CASPs – Procedure soon available on the eDesk PREPROD platform",
-     "url": "https://www.cssf.lu/en/2026/12/legal-reporting-for-eps-emes-and-casps-procedure-soon-available-on-the-edesk-preprod-platform/",
+     "title": "Development of the bank’s balance sheet total",
+     "url": "https://www.cssf.lu/en/2026/12/development-of-the-banks-balance-sheet-total/",
      "lang": "en",
-     "en": "Legal Reporting for EPs, EMEs and CASPs – Procedure soon available on the eDesk PREPROD platform",
-     "es": "Legal Reporting for EPs, EMEs and CASPs – Procedure soon available on the eDesk PREPROD platform"
-    },
-    {
-     "title": "Quarterly development of employment in banks",
-     "url": "https://www.cssf.lu/en/2026/12/quarterly-development-of-employment-in-banks/",
-     "lang": "en",
-     "en": "Quarterly development of employment in banks",
-     "es": "Quarterly development of employment in banks"
+     "en": "Development of the bank’s balance sheet total",
+     "es": "Development of the bank’s balance sheet total"
     }
    ],
    "error": ""
@@ -3684,44 +3598,8 @@
    "institution": "Reserve Bank of Malawi",
    "jurisdiction": "Malawi",
    "source": "https://www.rbm.mw",
-   "items": [
-    {
-     "title": "Governor's Statements and Events",
-     "url": "https://www.rbm.mw/MediaCenter/GovernorStatementsEvents/",
-     "lang": "en",
-     "en": "Governor's Statements and Events",
-     "es": "Governor's Statements and Events"
-    },
-    {
-     "title": "Employee of the Year",
-     "url": "https://www.rbm.mw/MediaCenter/EmployeeOfYear/",
-     "lang": "en",
-     "en": "Employee of the Year",
-     "es": "Employee of the Year"
-    },
-    {
-     "title": "Financial Statements",
-     "url": "https://www.rbm.mw/Publications/FinancialStatements/",
-     "lang": "ca",
-     "en": "Financial Statements",
-     "es": "Financial Statements"
-    },
-    {
-     "title": "Malawi Journal of Economics",
-     "url": "https://www.rbm.mw/Publications/MalawiJournalOfEconomics/",
-     "lang": "en",
-     "en": "Malawi Journal of Economics",
-     "es": "Malawi Journal of Economics"
-    },
-    {
-     "title": "Market Intelligence Reports",
-     "url": "https://www.rbm.mw/Publications/MarketIntelligenceReports/",
-     "lang": "da",
-     "en": "Market Intelligence Reports",
-     "es": "Market Intelligence Reports"
-    }
-   ],
-   "error": ""
+   "items": [],
+   "error": "ConnectTimeout HTTPSConnectionPool(host='www.rbm.mw', port=443): Max retries exceeded with url:"
   },
   {
    "institution": "Securities Commission",
@@ -4245,6 +4123,13 @@
    "source": "https://www.pcma.ps",
    "items": [
     {
+     "title": "هيئة سوق رأس المال الفلسطينية تعقد ورشة عمل فنية متخصصة حول المعيار الدولي لإعداد التقارير المالية رقم 18 (IFRS 18) بالتعاون مع شركة “ديلويت”",
+     "url": "https://www.pcma.ps/%d9%87%d9%8a%d8%a6%d8%a9-%d8%b3%d9%88%d9%82-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d8%a9-%d8%aa%d8%b9%d9%82%d8%af-%d9%88%d8%b1%d8%b4/",
+     "lang": "ar",
+     "en": "هيئة سوق رأس المال الفلسطينية تعقد ورشة عمل فنية متخصصة حول المعيار الدولي لإعداد التقارير المالية رقم 18 (IFRS 18) بالتعاون مع شركة “ديلويت”",
+     "es": "هيئة سوق رأس المال الفلسطينية تعقد ورشة عمل فنية متخصصة حول المعيار الدولي لإعداد التقارير المالية رقم 18 (IFRS 18) بالتعاون مع شركة “ديلويت”"
+    },
+    {
      "title": "هيئة سوق رأس المال تبحث آفاق تطوير التأجير التمويلي العقاري وتعزيز التكامل مع قطاع التطوير العقاري",
      "url": "https://www.pcma.ps/mortgage-pcma/",
      "lang": "ar",
@@ -4271,13 +4156,6 @@
      "lang": "ar",
      "en": "هيئة سوق رأس المال تبحث مع فريق الأمن الاقتصادي تنظيم أنشطة الاستثمار الجماعي وتعزيز حماية أموال المواطنين",
      "es": "هيئة سوق رأس المال تبحث مع فريق الأمن الاقتصادي تنظيم أنشطة الاستثمار الجماعي وتعزيز حماية أموال المواطنين"
-    },
-    {
-     "title": "هيئة سوق رأس المال ومؤسسة (Finance in Motion) توقّعان اتفاقية دعم فني لتطوير قطاع التأجير التمويلي",
-     "url": "https://www.pcma.ps/pcma_signing_fim/",
-     "lang": "ar",
-     "en": "هيئة سوق رأس المال ومؤسسة (Finance in Motion) توقّعان اتفاقية دعم فني لتطوير قطاع التأجير التمويلي",
-     "es": "هيئة سوق رأس المال ومؤسسة (Finance in Motion) توقّعان اتفاقية دعم فني لتطوير قطاع التأجير التمويلي"
     }
    ],
    "error": ""
@@ -4287,6 +4165,20 @@
    "jurisdiction": "Panama",
    "source": "https://www.supervalores.gob.pa",
    "items": [
+    {
+     "title": "SMV presentó en la reunión ampliada del CNBC resultados 2026 y proyecciones 2027",
+     "url": "https://supervalores.gob.pa/smv-presento-en-la-reunion-ampliada-del-cnbc-resultados-2026-y-proyecciones-2027/",
+     "lang": "es",
+     "en": "SMV presentó en la reunión ampliada del CNBC resultados 2026 y proyecciones 2027",
+     "es": "SMV presentó en la reunión ampliada del CNBC resultados 2026 y proyecciones 2027"
+    },
+    {
+     "title": "FECHA DE PAGO TARIFA DE SUPERVISION 2027",
+     "url": "https://supervalores.gob.pa/fecha-de-pago-tarifa-de-supervision-2027/",
+     "lang": "en",
+     "en": "FECHA DE PAGO TARIFA DE SUPERVISION 2027",
+     "es": "FECHA DE PAGO TARIFA DE SUPERVISION 2027"
+    },
     {
      "title": "Alpha Money Market Funds, Inc",
      "url": "https://supervalores.gob.pa/alpha-money-market-funds-inc/",
@@ -4307,20 +4199,6 @@
      "lang": "es",
      "en": "Comunicado #28 SMV informa horario especial y cierre de oficinas durante diciembre de 2026",
      "es": "Comunicado #28 SMV informa horario especial y cierre de oficinas durante diciembre de 2026"
-    },
-    {
-     "title": "SMV y Latinex comparten con periodistas los avances de transformación del mercado de valores 2026",
-     "url": "https://supervalores.gob.pa/smv-y-latinex-comparten-con-periodistas-los-avances-de-transformacion-del-mercado-de-valores-2026/",
-     "lang": "es",
-     "en": "SMV y Latinex comparten con periodistas los avances de transformación del mercado de valores 2026",
-     "es": "SMV y Latinex comparten con periodistas los avances de transformación del mercado de valores 2026"
-    },
-    {
-     "title": "SMV de Panamá participa en actividades del Comité de Mercados Emergentes y en Crecimiento de IOSCO (GEMC)",
-     "url": "https://supervalores.gob.pa/smv-de-panama-participa-en-actividades-del-comite-de-mercados-emergentes-y-en-crecimiento-de-iosco-gemc/",
-     "lang": "es",
-     "en": "SMV de Panamá participa en actividades del Comité de Mercados Emergentes y en Crecimiento de IOSCO (GEMC)",
-     "es": "SMV de Panamá participa en actividades del Comité de Mercados Emergentes y en Crecimiento de IOSCO (GEMC)"
     }
    ],
    "error": ""
@@ -4457,8 +4335,44 @@
    "institution": "Financial Supervisory Authority",
    "jurisdiction": "Romania",
    "source": "https://asfromania.ro/en/",
-   "items": [],
-   "error": "ConnectionError ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "items": [
+    {
+     "title": "Investor Alerts - Information",
+     "url": "https://asfromania.ro/en/a/19/investor-alerts---information",
+     "lang": "en",
+     "en": "Investor Alerts - Information",
+     "es": "Investor Alerts - Information"
+    },
+    {
+     "title": "International sanctions",
+     "url": "https://asfromania.ro/en/a/2988/sanctiuni-internationale--",
+     "lang": "en",
+     "en": "International sanctions",
+     "es": "International sanctions"
+    },
+    {
+     "title": "Proiect digitalizare - DACCIAPIFS",
+     "url": "https://asfromania.ro/en/a/3567/proiect-digitalizare---dacciapifs",
+     "lang": "ro",
+     "en": "Proiect digitalizare - DACCIAPIFS",
+     "es": "Proiect digitalizare - DACCIAPIFS"
+    },
+    {
+     "title": "Submit a petition/complaint",
+     "url": "https://portal.asfromania.ro/portal_ext/login.xhtml",
+     "lang": "fr",
+     "en": "Submit a petition/complaint",
+     "es": "Submit a petition/complaint"
+    },
+    {
+     "title": "Sustainable finance - Green transition",
+     "url": "https://asfromania.ro/en/a/2243/sustainable-finance---green-transition",
+     "lang": "en",
+     "en": "Sustainable finance - Green transition",
+     "es": "Sustainable finance - Green transition"
+    }
+   ],
+   "error": ""
   },
   {
    "institution": "The Bank of Russia",
@@ -4625,39 +4539,11 @@
    "source": "https://www.cnmv.es/Portal/AlDia/Comunicaciones-Publicas",
    "items": [
     {
-     "title": "La intermediación financiera no bancaria (IFNB) crece, pero se mantiene un bajo nivel de riesgo",
-     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bbb99b1ce-44f9-4074-bcf7-d22248582688%7d",
-     "lang": "es",
-     "en": "La intermediación financiera no bancaria (IFNB) crece, pero se mantiene un bajo nivel de riesgo",
-     "es": "La intermediación financiera no bancaria (IFNB) crece, pero se mantiene un bajo nivel de riesgo"
-    },
-    {
-     "title": "Amendment to the Circular on the accounting obligations of Spanish market infrastructures",
-     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc0ac9196-6cc7-4763-9b51-ab9d2fe32b28%7d",
+     "title": "The CNMV mourns the death of Julio Segura",
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bd8e6b82a-ed08-4478-bb2a-64bf456533c4%7d",
      "lang": "en",
-     "en": "Amendment to the Circular on the accounting obligations of Spanish market infrastructures",
-     "es": "Amendment to the Circular on the accounting obligations of Spanish market infrastructures"
-    },
-    {
-     "title": "ESMA warns consumers about risks of using unauthorised crypto providers",
-     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b13d0a7a0-2583-43c6-9773-b2de0aa16911%7d",
-     "lang": "en",
-     "en": "ESMA warns consumers about risks of using unauthorised crypto providers",
-     "es": "ESMA warns consumers about risks of using unauthorised crypto providers"
-    },
-    {
-     "title": "Public consultation on the draft Circular amending the standard notification form for listed companies´ own shares",
-     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b69a98c5b-1a6b-4ce3-9fe4-e386c15767e6%7d",
-     "lang": "en",
-     "en": "Public consultation on the draft Circular amending the standard notification form for listed companies´ own shares",
-     "es": "Public consultation on the draft Circular amending the standard notification form for listed companies´ own shares"
-    },
-    {
-     "title": "The CNMV approves the Circular simplifying regulations for fund management companies and investment firms",
-     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bde0dc22b-f0d0-4615-b32f-cada091ad6ef%7d",
-     "lang": "en",
-     "en": "The CNMV approves the Circular simplifying regulations for fund management companies and investment firms",
-     "es": "The CNMV approves the Circular simplifying regulations for fund management companies and investment firms"
+     "en": "The CNMV mourns the death of Julio Segura",
+     "es": "The CNMV mourns the death of Julio Segura"
     }
    ],
    "error": ""
@@ -4667,6 +4553,13 @@
    "jurisdiction": "Sri Lanka",
    "source": "https://www.sec.gov.lk",
    "items": [
+    {
+     "title": "Christmas",
+     "url": "https://www.sec.gov.lk/christmas-2026/",
+     "lang": "en",
+     "en": "Christmas",
+     "es": "Christmas"
+    },
     {
      "title": "Stock Dealer",
      "url": "https://www.sec.gov.lk/margin-providers-3/",
@@ -4694,13 +4587,6 @@
      "lang": "en",
      "en": "Vacancy Advertisement for the Position of Manager – Human Resources -2026.11.16",
      "es": "Vacancy Advertisement for the Position of Manager – Human Resources -2026.11.16"
-    },
-    {
-     "title": "To: Central Depository Systems (Pvt) Ltd",
-     "url": "https://www.sec.gov.lk/to-central-depository-systems-pvt-ltd/",
-     "lang": "en",
-     "en": "To: Central Depository Systems (Pvt) Ltd",
-     "es": "To: Central Depository Systems (Pvt) Ltd"
     }
    ],
    "error": ""
@@ -4742,7 +4628,7 @@
     {
      "title": "SEB temporarily subject to higher capital requirements due to model deficiencies",
      "url": "https://www.fi.se/en/published/important-memos-and-decisions/2026/seb-temporarily-subject-to-higher-capital-requirements-due-to-model-deficiencies/",
-     "lang": "en",
+     "lang": "es",
      "en": "SEB temporarily subject to higher capital requirements due to model deficiencies",
      "es": "SEB temporarily subject to higher capital requirements due to model deficiencies"
     },
@@ -4768,6 +4654,13 @@
    "jurisdiction": "Switzerland",
    "source": "https://www.finma.ch/en/news/",
    "items": [
+    {
+     "title": "Aktualisierte Sanktionsmeldung: ISIL (Da'esh) und Al-Kaida",
+     "url": "https://www.finma.ch/en/news/2026/12/20261230-sr-946-231-08/",
+     "lang": "de",
+     "en": "Aktualisierte Sanktionsmeldung: ISIL (Da'esh) und Al-Kaida",
+     "es": "Aktualisierte Sanktionsmeldung: ISIL (Da'esh) und Al-Kaida"
+    },
     {
      "title": "Aktualisierte Sanktionsmeldung: Demokratische Republik Kongo",
      "url": "https://www.finma.ch/en/news/2026/12/20261223-sr-946-231-12/",
@@ -4795,13 +4688,6 @@
      "lang": "en",
      "en": "Climate risks: institutions are establishing risk management frameworks",
      "es": "Climate risks: institutions are establishing risk management frameworks"
-    },
-    {
-     "title": "Aktualisierte Sanktionsmeldung: ISIL (Da'esh) und Al-Kaida",
-     "url": "https://www.finma.ch/en/news/2026/12/20261214-sr-946-231-08/",
-     "lang": "de",
-     "en": "Aktualisierte Sanktionsmeldung: ISIL (Da'esh) und Al-Kaida",
-     "es": "Aktualisierte Sanktionsmeldung: ISIL (Da'esh) und Al-Kaida"
     }
    ],
    "error": ""
@@ -4907,7 +4793,7 @@
     {
      "title": "Jaarverslag en AFM agenda",
      "url": "https://www.afm.nl/nl-nl/over-de-afm/verslaglegging",
-     "lang": "nl",
+     "lang": "af",
      "en": "Jaarverslag en AFM agenda",
      "es": "Jaarverslag en AFM agenda"
     },
@@ -4941,39 +4827,39 @@
    "source": "https://www.cmf.tn",
    "items": [
     {
-     "title": "Valeurs liquidatives du 25 Décembre 2026",
-     "url": "https://www.cmf.tn/?q=valeurs-liquidatives-du-25-d%C3%A9cembre-2026",
-     "lang": "fr",
-     "en": "Valeurs liquidatives du 25 Décembre 2026",
-     "es": "Valeurs liquidatives du 25 Décembre 2026"
+     "title": "AGO : SITEX",
+     "url": "https://www.cmf.tn/?q=ago-sitex-1",
+     "lang": "pt",
+     "en": "AGO : SITEX",
+     "es": "AGO : SITEX"
     },
     {
-     "title": "Agrément de liquidation d'un OPCVM : FCPR IN'TECH",
-     "url": "https://www.cmf.tn/?q=agr%C3%A9ment-de-liquidation-dun-opcvm-fcpr-intech",
+     "title": "Agrément de liquidation d'un OPCVM : FCPR INTILAQ FOR GROWTH",
+     "url": "https://www.cmf.tn/?q=agr%C3%A9ment-de-liquidation-dun-opcvm-fcpr-intilaq-growth",
      "lang": "fr",
-     "en": "Agrément de liquidation d'un OPCVM : FCPR IN'TECH",
-     "es": "Agrément de liquidation d'un OPCVM : FCPR IN'TECH"
+     "en": "Agrément de liquidation d'un OPCVM : FCPR INTILAQ FOR GROWTH",
+     "es": "Agrément de liquidation d'un OPCVM : FCPR INTILAQ FOR GROWTH"
     },
     {
-     "title": "Valeurs liquidatives du 24 Décembre 2026",
-     "url": "https://www.cmf.tn/?q=valeurs-liquidatives-du-24-d%C3%A9cembre-2026",
+     "title": "Agrément de liquidation d'un OPCVM : FCPR INTILAQ FOR EXCELLENCE",
+     "url": "https://www.cmf.tn/?q=agr%C3%A9ment-de-liquidation-dun-opcvm-fcpr-intilaq-excellence",
      "lang": "fr",
-     "en": "Valeurs liquidatives du 24 Décembre 2026",
-     "es": "Valeurs liquidatives du 24 Décembre 2026"
+     "en": "Agrément de liquidation d'un OPCVM : FCPR INTILAQ FOR EXCELLENCE",
+     "es": "Agrément de liquidation d'un OPCVM : FCPR INTILAQ FOR EXCELLENCE"
     },
     {
-     "title": "LLOYD Vie",
-     "url": "https://www.cmf.tn/?q=lloyd-vie-1",
-     "lang": "lv",
-     "en": "LLOYD Vie",
-     "es": "LLOYD Vie"
+     "title": "Projet AGO : STAR",
+     "url": "https://www.cmf.tn/?q=projet-ago-star-0",
+     "lang": "hr",
+     "en": "Projet AGO : STAR",
+     "es": "Projet AGO : STAR"
     },
     {
-     "title": "Emission d'un emprunt obligataire subordonné sans recours à l'Appel Public à l'Epargne : « Attijari bank Subordonné 2026-1 »",
-     "url": "https://www.cmf.tn/?q=emission-dun-emprunt-obligataire-subordonn%C3%A9-sans-recours-%C3%A0-lappel-public-%C3%A0-lepargne-%C2%AB-attijari-bank",
-     "lang": "fr",
-     "en": "Emission d'un emprunt obligataire subordonné sans recours à l'Appel Public à l'Epargne : « Attijari bank Subordonné 2026-1 »",
-     "es": "Emission d'un emprunt obligataire subordonné sans recours à l'Appel Public à l'Epargne : « Attijari bank Subordonné 2026-1 »"
+     "title": "STAR : AGO",
+     "url": "https://www.cmf.tn/?q=star-ago",
+     "lang": "de",
+     "en": "STAR : AGO",
+     "es": "STAR : AGO"
     }
    ],
    "error": ""
@@ -5007,7 +4893,7 @@
     {
      "title": "Investment Portal of Türkiye",
      "url": "https://www.invest.gov.tr/",
-     "lang": "en",
+     "lang": "tr",
      "en": "Investment Portal of Türkiye",
      "es": "Investment Portal of Türkiye"
     },
@@ -5112,7 +4998,7 @@
    "jurisdiction": "Ukraine",
    "source": "https://www.nssmc.gov.ua/en/news/",
    "items": [],
-   "error": "HTTPError 523 Server Error: <none> for url: https://www.nssmc.gov.ua/en/news/"
+   "error": "sin titulares en el HTML"
   },
   {
    "institution": "Capital Market Authority",
@@ -5163,11 +5049,18 @@
    "source": "https://www.fca.org.uk/news",
    "items": [
     {
-     "title": "wearecarmoola.com (clone of FCA authorised firms)",
-     "url": "https://www.fca.org.uk/news/warnings/wearecarmoolacom-clone-fca-authorised-firms",
+     "title": "jb-management.net / jb-management.cc (Clone of FCA authorised firm)",
+     "url": "https://www.fca.org.uk/news/warnings/jb-managementnet-jb-managementcc-clone-fca-authorised-firm",
      "lang": "en",
-     "en": "wearecarmoola.com (clone of FCA authorised firms)",
-     "es": "wearecarmoola.com (clone of FCA authorised firms)"
+     "en": "jb-management.net / jb-management.cc (Clone of FCA authorised firm)",
+     "es": "jb-management.net / jb-management.cc (Clone of FCA authorised firm)"
+    },
+    {
+     "title": "KNG International Advisors",
+     "url": "https://www.fca.org.uk/news/warnings/kng-international-advisors",
+     "lang": "en",
+     "en": "KNG International Advisors",
+     "es": "KNG International Advisors"
     },
     {
      "title": "Financial Services Register",
@@ -5184,18 +5077,11 @@
      "es": "How to complain about a firm"
     },
     {
-     "title": "FCA opens investigation into Own Gold Global Limited 23/12/2026",
-     "url": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
+     "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf 29/12/2026",
+     "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
      "lang": "en",
-     "en": "FCA opens investigation into Own Gold Global Limited 23/12/2026",
-     "es": "FCA opens investigation into Own Gold Global Limited 23/12/2026"
-    },
-    {
-     "title": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims 22/12/2026",
-     "url": "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
-     "lang": "en",
-     "en": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims 22/12/2026",
-     "es": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims 22/12/2026"
+     "en": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf 29/12/2026",
+     "es": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf 29/12/2026"
     }
    ],
    "error": ""
@@ -5262,44 +5148,8 @@
    "institution": "Banco Central del Uruguay",
    "jurisdiction": "Uruguay",
    "source": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Sala-de-prensa.aspx",
-   "items": [
-    {
-     "title": "23 de diciembre de 2026 El presidente del BCU explicó los fundamentos de la última decisión de política monetaria Guillermo Tolosa profundizó en los factores que llevaron a incrementar la Tasa de Política Monetaria a 6,25%",
-     "url": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=582&title=El-presidente-del-BCU-explicó-los-fundamentos-de-la-última-decisión-de-política-monetaria",
-     "lang": "es",
-     "en": "23 de diciembre de 2026 El presidente del BCU explicó los fundamentos de la última decisión de política monetaria Guillermo Tolosa profundizó en los factores que llevaron a incrementar la Tasa de Política Monetaria a 6,25%",
-     "es": "23 de diciembre de 2026 El presidente del BCU explicó los fundamentos de la última decisión de política monetaria Guillermo Tolosa profundizó en los factores que llevaron a incrementar la Tasa de Política Monetaria a 6,25%"
-    },
-    {
-     "title": "23 de diciembre de 2026 El BCU incrementa la Tasa de Política Monetaria a 6,25% Comunicado del Comité de Política Monetaria",
-     "url": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=583&title=El-BCU-incrementa-la-Tasa-de-Política-Monetaria-a-6,25%",
-     "lang": "es",
-     "en": "23 de diciembre de 2026 El BCU incrementa la Tasa de Política Monetaria a 6,25% Comunicado del Comité de Política Monetaria",
-     "es": "23 de diciembre de 2026 El BCU incrementa la Tasa de Política Monetaria a 6,25% Comunicado del Comité de Política Monetaria"
-    },
-    {
-     "title": "22 de diciembre de 2026 Comunicado del Banco Central del Uruguay Acerca de la empresa MiDinero",
-     "url": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=581&title=Comunicado-del-Banco-Central-del-Uruguay",
-     "lang": "es",
-     "en": "22 de diciembre de 2026 Comunicado del Banco Central del Uruguay Acerca de la empresa MiDinero",
-     "es": "22 de diciembre de 2026 Comunicado del Banco Central del Uruguay Acerca de la empresa MiDinero"
-    },
-    {
-     "title": "15 de diciembre de 2026 Atención al público durante las últimas semanas de diciembre Horarios del Banco Central del Uruguay y de las instituciones financieras",
-     "url": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=578&title=Atención-al-público-durante-las-últimas-semanas-de-diciembre",
-     "lang": "es",
-     "en": "15 de diciembre de 2026 Atención al público durante las últimas semanas de diciembre Horarios del Banco Central del Uruguay y de las instituciones financieras",
-     "es": "15 de diciembre de 2026 Atención al público durante las últimas semanas de diciembre Horarios del Banco Central del Uruguay y de las instituciones financieras"
-    },
-    {
-     "title": "11 de diciembre de 2026 Evento institucional reunió a expresidentes del BCU El encuentro puso en valor la continuidad institucional y la contribución de quienes condujeron el Banco en las últimas dos décadas",
-     "url": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=577&title=Evento-institucional-reunió-a-expresidentes-del-BCU",
-     "lang": "es",
-     "en": "11 de diciembre de 2026 Evento institucional reunió a expresidentes del BCU El encuentro puso en valor la continuidad institucional y la contribución de quienes condujeron el Banco en las últimas dos décadas",
-     "es": "11 de diciembre de 2026 Evento institucional reunió a expresidentes del BCU El encuentro puso en valor la continuidad institucional y la contribución de quienes condujeron el Banco en las últimas dos décadas"
-    }
-   ],
-   "error": ""
+   "items": [],
+   "error": "ConnectTimeout HTTPSConnectionPool(host='www.bcu.gub.uy', port=443): Max retries exceeded with "
   },
   {
    "institution": "National Agency of Perspective Projects of the Republic of Uzbekistan",
@@ -5348,8 +5198,44 @@
    "institution": "State Securities Commission",
    "jurisdiction": "Vietnam",
    "source": "https://www.ssc.gov.vn",
-   "items": [],
-   "error": "ReadTimeout HTTPSConnectionPool(host='ssc.gov.vn', port=443): Read timed out. (read timeout="
+   "items": [
+    {
+     "title": "Bộ Tài chính, UBCKNN đăng tải Bản tổng hợp ý kiến, tiếp thu, giải trình ý kiến góp ý về dự thảo Thông tư sửa đổi, bổ sung một số điều của Thông tư số 118/2020/TT-BTC, Thông tư số 115/2025/TT-BTC",
+     "url": "https://www.ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620177232",
+     "lang": "vi",
+     "en": "Bộ Tài chính, UBCKNN đăng tải Bản tổng hợp ý kiến, tiếp thu, giải trình ý kiến góp ý về dự thảo Thông tư sửa đổi, bổ sung một số điều của Thông tư số 118/2020/TT-BTC, Thông tư số 115/2025/TT-BTC",
+     "es": "Bộ Tài chính, UBCKNN đăng tải Bản tổng hợp ý kiến, tiếp thu, giải trình ý kiến góp ý về dự thảo Thông tư sửa đổi, bổ sung một số điều của Thông tư số 118/2020/TT-BTC, Thông tư số 115/2025/TT-BTC"
+    },
+    {
+     "title": "Nâng hạng thị trường chứng khoán Việt Nam – Một trong các dấu ấn nổi bật của ngành Tài chính năm 2026",
+     "url": "https://www.ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620177221",
+     "lang": "vi",
+     "en": "Nâng hạng thị trường chứng khoán Việt Nam – Một trong các dấu ấn nổi bật của ngành Tài chính năm 2026",
+     "es": "Nâng hạng thị trường chứng khoán Việt Nam – Một trong các dấu ấn nổi bật của ngành Tài chính năm 2026"
+    },
+    {
+     "title": "Bộ Tài chính ban hành Thông tư số 188/2026/TT-BTC ngày 25/12/2026 hướng dẫn công bố thông tin trên thị trường chứng khoán",
+     "url": "https://www.ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620177212",
+     "lang": "vi",
+     "en": "Bộ Tài chính ban hành Thông tư số 188/2026/TT-BTC ngày 25/12/2026 hướng dẫn công bố thông tin trên thị trường chứng khoán",
+     "es": "Bộ Tài chính ban hành Thông tư số 188/2026/TT-BTC ngày 25/12/2026 hướng dẫn công bố thông tin trên thị trường chứng khoán"
+    },
+    {
+     "title": "Thư chúc mừng năm mới 2027 của Chủ tịch Ủy ban Chứng khoán Nhà nước",
+     "url": "https://www.ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620177195",
+     "lang": "vi",
+     "en": "Thư chúc mừng năm mới 2027 của Chủ tịch Ủy ban Chứng khoán Nhà nước",
+     "es": "Thư chúc mừng năm mới 2027 của Chủ tịch Ủy ban Chứng khoán Nhà nước"
+    },
+    {
+     "title": "Lễ ký kết Quy chế phối hợp giữa Bộ Tài chính, Bộ Công an, Ngân hàng Nhà nước Việt Nam trong công tác quản lý nhà nước đối với việc triển khai thí điểm thị trường tài sản mã hóa",
+     "url": "https://www.ssc.gov.vn/webcenter/portal/ubck/pages_r/l/chitit?dDocName=APPSSCGOVVN1620177183",
+     "lang": "vi",
+     "en": "Lễ ký kết Quy chế phối hợp giữa Bộ Tài chính, Bộ Công an, Ngân hàng Nhà nước Việt Nam trong công tác quản lý nhà nước đối với việc triển khai thí điểm thị trường tài sản mã hóa",
+     "es": "Lễ ký kết Quy chế phối hợp giữa Bộ Tài chính, Bộ Công an, Ngân hàng Nhà nước Việt Nam trong công tác quản lý nhà nước đối với việc triển khai thí điểm thị trường tài sản mã hóa"
+    }
+   ],
+   "error": ""
   },
   {
    "institution": "Autorité des Marchés Financiers de l’UMOA",
@@ -5364,39 +5250,39 @@
    "source": "https://www.seczambia.org.zm",
    "items": [
     {
-     "title": "GRZ Bonds Secondary Market Trade Summary Report 23.12.2026",
-     "url": "https://www.seczambia.org.zm/grz-bonds-secondary-market-trade-summary-report-23-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grz-bonds-secondary-market-trade-summary-report-23-12-2026",
+     "title": "GRZ Bonds Secondary Market Trade Summary Report 30.12.2026",
+     "url": "https://www.seczambia.org.zm/grz-bonds-secondary-market-trade-summary-report-30-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grz-bonds-secondary-market-trade-summary-report-30-12-2026",
      "lang": "en",
-     "en": "GRZ Bonds Secondary Market Trade Summary Report 23.12.2026",
-     "es": "GRZ Bonds Secondary Market Trade Summary Report 23.12.2026"
+     "en": "GRZ Bonds Secondary Market Trade Summary Report 30.12.2026",
+     "es": "GRZ Bonds Secondary Market Trade Summary Report 30.12.2026"
     },
     {
-     "title": "SECOND NRA Report 2025",
-     "url": "https://www.seczambia.org.zm/second-nra-report-2025/?utm_source=rss&utm_medium=rss&utm_campaign=second-nra-report-2025",
+     "title": "Circular-2-of-2025-Investement Advisers Return",
+     "url": "https://www.seczambia.org.zm/circular-2-of-2025-investement-advisers-return/?utm_source=rss&utm_medium=rss&utm_campaign=circular-2-of-2025-investement-advisers-return",
      "lang": "en",
-     "en": "SECOND NRA Report 2025",
-     "es": "SECOND NRA Report 2025"
+     "en": "Circular-2-of-2025-Investement Advisers Return",
+     "es": "Circular-2-of-2025-Investement Advisers Return"
     },
     {
-     "title": "GRZ Bonds Secondary Market Trade Summary Report 22.12.2026",
-     "url": "https://www.seczambia.org.zm/grz-bonds-secondary-market-trade-summary-report-22-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grz-bonds-secondary-market-trade-summary-report-22-12-2026",
+     "title": "Circular-2-of-2025-Investment Advisers Return Template",
+     "url": "https://www.seczambia.org.zm/circular-2-of-2025-investment-advisers-return-template/?utm_source=rss&utm_medium=rss&utm_campaign=circular-2-of-2025-investment-advisers-return-template",
      "lang": "en",
-     "en": "GRZ Bonds Secondary Market Trade Summary Report 22.12.2026",
-     "es": "GRZ Bonds Secondary Market Trade Summary Report 22.12.2026"
+     "en": "Circular-2-of-2025-Investment Advisers Return Template",
+     "es": "Circular-2-of-2025-Investment Advisers Return Template"
     },
     {
-     "title": "GRZ Bonds Secondary Market Trade Summary Report 21.12.2026",
-     "url": "https://www.seczambia.org.zm/grz-bonds-secondary-market-trade-summary-report-21-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grz-bonds-secondary-market-trade-summary-report-21-12-2026",
+     "title": "GRZ Bonds Secondary Market Trade Summary Report 28.12.2026",
+     "url": "https://www.seczambia.org.zm/grz-bonds-secondary-market-trade-summary-report-28-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grz-bonds-secondary-market-trade-summary-report-28-12-2026",
      "lang": "en",
-     "en": "GRZ Bonds Secondary Market Trade Summary Report 21.12.2026",
-     "es": "GRZ Bonds Secondary Market Trade Summary Report 21.12.2026"
+     "en": "GRZ Bonds Secondary Market Trade Summary Report 28.12.2026",
+     "es": "GRZ Bonds Secondary Market Trade Summary Report 28.12.2026"
     },
     {
-     "title": "GRZ Bonds Secondary Market Trade Summary Report 18.12.2026",
-     "url": "https://www.seczambia.org.zm/grz-bonds-secondary-market-trade-summary-report-18-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grz-bonds-secondary-market-trade-summary-report-18-12-2026",
+     "title": "GRZ Bonds Secondary Market Trade Summary Report 24.12.2026",
+     "url": "https://www.seczambia.org.zm/grz-bonds-secondary-market-trade-summary-report-24-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=grz-bonds-secondary-market-trade-summary-report-24-12-2026",
      "lang": "en",
-     "en": "GRZ Bonds Secondary Market Trade Summary Report 18.12.2026",
-     "es": "GRZ Bonds Secondary Market Trade Summary Report 18.12.2026"
+     "en": "GRZ Bonds Secondary Market Trade Summary Report 24.12.2026",
+     "es": "GRZ Bonds Secondary Market Trade Summary Report 24.12.2026"
     }
    ],
    "error": ""
